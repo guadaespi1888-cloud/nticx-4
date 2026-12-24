@@ -1,6 +1,8 @@
 # Glosario
 
-Un término por línea, así: - **Alfabetización digital**: conjunto de saberes técnicos, informacionales y ciudadanos para usar la tecnología con criterio.
+Un término por línea, así: `- **Palabra**: definición.`
+
+- **Alfabetización digital**: conjunto de saberes técnicos, informacionales y ciudadanos para usar la tecnología con criterio.
 - **Algoritmo**: Conjunto ordenado de pasos o reglas para resolver un problema.
 - **All-in-One**: computadora de escritorio con todos los componentes dentro del cuerpo del monitor.
 - **ALU**: Unidad aritmético-lógica: parte de la CPU que hace cálculos y comparaciones.
@@ -69,7 +71,6 @@ Un término por línea, así: - **Alfabetización digital**: conjunto de saberes
 - **Topología**: Forma en que se conectan los equipos de una red.
 - **Troyano**: malware que se disfraza de programa útil.
 - **Técnica**: conjunto de procedimientos y habilidades para hacer una tarea.
-- **Término**: definición.
 - **Unidad de control**: la parte de la CPU que coordina las operaciones.
 - **Verificación en dos pasos**: Segundo control, además de la contraseña, para entrar a una cuenta.
 - **Virus**: malware que se copia dentro de otros programas y daña archivos.
