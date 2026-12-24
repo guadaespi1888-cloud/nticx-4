@@ -1,5 +1,12 @@
 [
   {
+    "version": "2027.3",
+    "fecha": "2026-12-24",
+    "cambios": [
+      "Fondo claro en toda la app, para que se lea mejor en el proyector. El modo oscuro sigue en el botón de arriba."
+    ]
+  },
+  {
     "version": "2027.2",
     "fecha": "2026-12-24",
     "cambios": [

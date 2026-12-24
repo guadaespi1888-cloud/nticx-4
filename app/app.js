@@ -176,7 +176,9 @@ function poner(o) {
   if (Escena.parar) Escena.parar();
   document.title = (o.titulo ? o.titulo + ' · ' : '') + 'NTICx 4.º';
   document.body.className = (o.clase || '') + (o.unidad ? ' u' + o.unidad : '');
-  var claro = raizHtml.getAttribute('data-tema') === 'claro';
+  // En computadora, las presentaciones abren siempre claras: se ven mejor en el proyector.
+  var claro = (o.clase === 'p-diapos' && !celu()) || temaElegido() === 'claro';
+  raizHtml.setAttribute('data-tema', claro ? 'claro' : 'oscuro');
   barra.innerHTML = (o.volver !== undefined
     ? '<a class="volver tecla" href="' + o.volver + '" aria-label="Volver">' + ico('volver') + '</a><span class="lugar">' + esc(o.lugar || '') + '</span>' + (o.unidad ? bits(o.unidad) : '')
     : '<a class="marca" href="#/">' + LOGO + '<span>NTICx</span></a><span class="lugar"></span>') +
@@ -194,9 +196,10 @@ function abrirMenu(si) {
   $('[data-menu]', pie).setAttribute('aria-expanded', si);
   if (si) $('.tope .tecla').focus(); else if (celu() && menu.contains(document.activeElement)) $('[data-menu]', pie).focus();
 }
+function temaElegido() { return traer('tema') === 'oscuro' ? 'oscuro' : 'claro'; }
 function cambiarTema() {
   var t = raizHtml.getAttribute('data-tema') === 'claro' ? 'oscuro' : 'claro', b = $('[data-cambiar-tema]', barra);
-  raizHtml.setAttribute('data-tema', t); guardar('tema', t);
+  raizHtml.setAttribute('data-tema', t); if (celu() || !$('.diapos')) guardar('tema', t);
   b.innerHTML = ico(t === 'claro' ? 'luna' : 'sol'); b.setAttribute('aria-label', t === 'claro' ? 'Usar colores oscuros' : 'Usar colores claros');
   var r = $('input[name=tema][value=' + t + ']'); if (r) r.checked = true;
 }
@@ -622,7 +625,7 @@ function bajar() {
 }
 
 function ajustes() {
-  var t = document.documentElement.getAttribute('data-tema'), l = document.documentElement.getAttribute('data-letra') || 'normal';
+  var t = temaElegido(), l = document.documentElement.getAttribute('data-letra') || 'normal';
   var op = function (g, v, x, on) { return '<label><input type="radio" name="' + g + '" value="' + v + '"' + (on ? ' checked' : '') + '><span>' + x + '</span></label>'; };
   poner({ html: '<h1>Ajustes</h1><fieldset><legend>Pantalla</legend>' + op('tema', 'claro', 'Clara', t === 'claro') + op('tema', 'oscuro', 'Oscura', t !== 'claro') + '</fieldset>' +
     '<fieldset><legend>Tamaño de la letra</legend>' + op('letra', 'chica', 'Chica', l === 'chica') + op('letra', 'normal', 'Normal', l === 'normal') + op('letra', 'grande', 'Grande', l === 'grande') + op('letra', 'enorme', 'Muy grande', l === 'enorme') + '</fieldset>' +

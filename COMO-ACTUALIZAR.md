@@ -32,7 +32,7 @@ Si un archivo no existe, la app muestra «Próximamente». Cuando lo agregás, a
 
 En **Presentaciones**, tocá **Proyectar**. Con el teclado: flechas o espacio para pasar, flecha abajo para mostrar la próxima respuesta, `F` para pantalla completa, `C` para cambiar entre colores claros y oscuros, `Esc` para salir. Los controles remotos de presentaciones que mandan avanzar y retroceder de página también tendrían que andar.
 
-Si el aula tiene mucha luz, probá los colores claros.
+En la computadora, las presentaciones abren siempre con fondo claro, que se ve mejor en el proyector. Si el aula está a oscuras y preferís fondo oscuro, apretá `C`.
 
 ## Cuando salga el calendario oficial
 
