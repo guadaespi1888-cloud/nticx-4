@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="dib" viewBox="0 0 320 180">
+<rect class="s" x="12" y="30" width="140" height="92" rx="10"/><rect class="l n" x="12" y="30" width="140" height="92" rx="10"/>
+<rect class="s" x="168" y="30" width="140" height="92" rx="10"/><rect class="l n" x="168" y="30" width="140" height="92" rx="10"/>
+<text x="82" y="20">RAM</text><text x="238" y="20">Disco</text>
+<g class="antes"><rect class="fu" x="26" y="46" width="112" height="26" rx="6"/><rect class="fu" x="26" y="80" width="112" height="26" rx="6"/><text class="tb c" x="82" y="64">tarea sin guardar</text><text class="tb c" x="82" y="98">apps abiertas</text><text class="c" x="82" y="144">se está usando</text></g>
+<g class="luego"><text class="c" x="82" y="80">vacía</text><text x="82" y="146">se borró</text></g>
+<rect class="fu" x="182" y="46" width="112" height="26" rx="6"/><rect class="fu" x="182" y="80" width="112" height="26" rx="6"/><text class="tb c" x="238" y="64">fotos</text><text class="tb c" x="238" y="98">tarea guardada</text><text class="c" x="238" y="144">queda guardado</text>
+<path class="ru" d="m164 134-10 16h12l-8 16"/>
+</svg>

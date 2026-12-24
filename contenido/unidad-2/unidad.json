@@ -1,0 +1,34 @@
+{
+  "titulo": "La computadora por dentro",
+  "cuatrimestre": 1,
+  "resumen": "Qué pasa adentro de una computadora, qué equipo conviene para cada uso y cómo cuidarlo.",
+  "fichas": [
+    {
+      "numero": 4,
+      "semana": 4,
+      "titulo": "Entrada, proceso y salida"
+    },
+    {
+      "numero": 5,
+      "semana": 5,
+      "titulo": "Auditoría de un equipo"
+    },
+    {
+      "numero": 6,
+      "semana": 6,
+      "titulo": "Cuatro equipos, cuatro usos",
+      "evaluable": true
+    },
+    {
+      "numero": 7,
+      "semana": 7,
+      "titulo": "El sistema operativo y los intrusos"
+    },
+    {
+      "numero": 8,
+      "semana": 8,
+      "titulo": "Protocolo de mantenimiento",
+      "evaluable": true
+    }
+  ]
+}

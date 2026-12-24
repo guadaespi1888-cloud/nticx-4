@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="dib" viewBox="0 0 320 170">
+<g transform="translate(53 70)"><path class="l" d="M-34 34 30 18M-30 18 34 34" stroke-width="7"/><path class="fu llama" d="M0 14c-20-6-20-26-6-40 0 8 4 10 8 12 2-10-2-18-4-24 18 8 28 30 18 44-4 6-10 8-16 8z"/></g>
+<g transform="translate(160 70)"><rect class="s" x="-14" y="-4" width="28" height="42" rx="4"/><rect class="l n" x="-14" y="-4" width="28" height="42" rx="4"/><path class="l" d="M-14 6h28M-10-4v-8h12v8"/><path class="fu llama" d="M-4-16c-8-4-6-16 2-24 8 10 12 20 2 24z"/></g>
+<g transform="translate(267 70)"><rect class="s" x="-32" y="-6" width="64" height="44" rx="4"/><rect class="l n" x="-32" y="-6" width="64" height="44" rx="4"/><path class="l" d="M-20 16h40v14h-40zM-18 4h.1M-6 4h.1M6 4h.1" stroke-width="4"/><g class="llama"><path class="fu" d="M-22-10c-4-6 0-10 2-14 2 4 6 8 2 14zM-6-10c-4-6 0-10 2-14 2 4 6 8 2 14zM10-10c-4-6 0-10 2-14 2 4 6 8 2 14z"/></g><path class="ru" d="M14-40 6-28h8l-4 10"/></g>
+<path class="l" d="M97 74h16m-6-6 6 6-6 6M205 74h16m-6-6 6 6-6 6"/>
+<text x="53" y="138">Técnica</text><text x="160" y="138">Tecnología</text><text x="267" y="138">Innovación</text>
+<text class="c" x="53" y="157">saber hacer</text><text class="c" x="160" y="157">resolver</text><text class="c" x="267" y="157">mejorar</text>
+</svg>

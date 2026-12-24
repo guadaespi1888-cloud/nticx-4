@@ -1,0 +1,19 @@
+{
+  "titulo": "Peligros en línea y convivencia digital",
+  "cuatrimestre": 2,
+  "resumen": "Huella digital, grooming, sexting, ciberbullying, qué dice la ley y dónde pedir ayuda.",
+  "fichas": [
+    {
+      "numero": 23,
+      "semana": 6,
+      "titulo": "Investigación colaborativa",
+      "evaluable": true
+    },
+    {
+      "numero": 24,
+      "semana": 7,
+      "titulo": "Convivencia digital"
+    }
+  ],
+  "ayuda": true
+}

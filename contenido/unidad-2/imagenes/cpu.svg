@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="dib" viewBox="0 0 320 200">
+<path class="l" d="M60 22V8M100 22V8M140 22V8M180 22V8M220 22V8M260 22V8M60 178v14M100 178v14M140 178v14M180 178v14M220 178v14M260 178v14"/>
+<rect class="s" x="30" y="20" width="260" height="160" rx="12"/><rect class="l n" x="30" y="20" width="260" height="160" rx="12"/>
+<rect class="fu" x="44" y="34" width="232" height="44" rx="8"/><text class="tb" x="160" y="53">Unidad de control</text><text class="tb c" x="160" y="70">coordina</text>
+<rect class="fu" x="44" y="108" width="110" height="56" rx="8"/><text class="tb" x="99" y="133">ALU</text><text class="tb c" x="99" y="151">calcula</text>
+<rect class="fu" x="166" y="108" width="110" height="56" rx="8"/><text class="tb" x="221" y="133">Registros</text><text class="tb c" x="221" y="151">lo inmediato</text>
+<path class="ru pulso" d="M99 80v26M221 80v26"/>
+</svg>

@@ -1,0 +1,22 @@
+{
+  "titulo": "Las NTICx y la información",
+  "cuatrimestre": 1,
+  "resumen": "Qué son las NTICx, en qué se diferencian un dato y una información, y qué son el hardware, el software y el infoware.",
+  "fichas": [
+    {
+      "numero": 1,
+      "semana": 1,
+      "titulo": "¿Técnica, tecnología o innovación?"
+    },
+    {
+      "numero": 2,
+      "semana": 2,
+      "titulo": "Del dato a la información"
+    },
+    {
+      "numero": 3,
+      "semana": 3,
+      "titulo": "Mi vida conectada"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+// Pruebas de funcionamiento sin conexión. Uso: node herramientas/probar.mjs
+import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path';
+import { execFileSync } from 'node:child_process'; import { createRequire } from 'node:module'; import { fileURLToPath } from 'node:url';
+import { servir } from './servir.mjs';
+const { chromium } = createRequire(import.meta.url)('playwright');
+const raiz = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..'), T = fs.mkdtempSync(path.join(os.tmpdir(), 'ntic-'));
+let mal = 0; const ok = (c, t) => { console.log((c ? '✓ ' : '✗ ') + t); if (!c) mal++; };
+const armar = (salida, contenido) => execFileSync('node', [path.join(raiz, 'herramientas/armar.mjs'), '--borrador'], { env: { ...process.env, SALIDA: salida, CONTENIDO: contenido } });
+// Versión 1: el contenido actual. Versión 2: con cambios en las dos unidades.
+const v1 = path.join(T, 'v1'), v2 = path.join(T, 'v2'), c2 = path.join(T, 'c2');
+armar(v1, path.join(raiz, 'contenido')); fs.cpSync(path.join(raiz, 'contenido'), c2, { recursive: true });
+for (const n of [1, 2]) fs.appendFileSync(`${c2}/unidad-${n}/explicacion.md`, '\n## Agregado de prueba\n\nTexto nuevo de la versión dos.\n');
+const nov = JSON.parse(fs.readFileSync(c2 + '/novedades.json')); fs.writeFileSync(c2 + '/novedades.json', JSON.stringify([{ version: '9999.1', fecha: '2027-01-01', cambios: ['Cambio de prueba'] }, ...nov]));
+armar(v2, c2);
+const curso = JSON.parse(fs.readFileSync(v1 + '/datos/curso.json'));
+
+const vp = { viewport: { width: 360, height: 640 }, isMobile: true, hasTouch: true };
+const ir = async (p, h) => { await p.evaluate(x => { location.hash = x; }, h); await p.waitForTimeout(150); };
+const abrirCon = async (perfil, U) => { const c = await chromium.launchPersistentContext(perfil, vp); const p = c.pages()[0] || await c.newPage(); p.errores = []; p.on('pageerror', e => p.errores.push(e.message)); await p.goto(U).catch(e => p.errores.push(e.message)); return { c, p }; };
+const cerrar = s => new Promise(r => { s.closeAllConnections(); s.close(r); });
+// Servidor que corta la conexión después de N archivos
+const conCorte = async (carpeta, puerto) => {
+  const s = await servir(carpeta, puerto); const [f] = s.listeners('request'); s.removeAllListeners('request'); s.pedidos = []; s.quedan = Infinity;
+  s.on('request', (q, r) => { if (q.url.includes('?v=')) { if (s.quedan-- <= 0) return q.socket.destroy(); s.pedidos.push(q.url); } f(q, r); }); return s;
+};
+const rutas = ['#/', '#/buscar', '#/agenda', '#/ayuda', '#/ajustes', '#/instalar/android', '#/instalar/ios', ...curso.unidades.flatMap(u => [`#/unidad/${u.numero}`, ...(u.explicacion ? [`#/unidad/${u.numero}/explicacion`] : []), ...(u.presentacion ? [`#/presentacion/${u.numero}`] : []), ...u.fichas.filter(f => f.lista).map(f => `#/ficha/${f.numero}`)])];
+const recorrer = async p => { const f = []; for (const r of rutas) { await ir(p, r); const t = await p.textContent('main'); if (/todavía no está en tu celular|No pudimos|No encontramos esa/.test(t) || !(await p.$('main h1'))) f.push(r); } return f; };
+
+async function sinConexion() {
+  const s = await conCorte(v1), P = s.address().port, U = `http://localhost:${P}/app/`, perfil = path.join(T, 'p1'), afuera = [];
+  let { c, p } = await abrirCon(perfil, U); p.on('request', q => { if (!q.url().startsWith(U) && !q.url().startsWith('data:')) afuera.push(q.url()); });
+  await p.waitForSelector('h1'); ok((await p.textContent('h1')) === 'Instalá la app', 'La primera vez muestra cómo instalar');
+  await ir(p, '#/descarga'); await p.click('[data-bajar]'); await p.waitForSelector('.listo');
+  ok((await p.textContent('.listo')).includes(curso.version), 'Muestra «Listo para usar sin internet» con la versión');
+  await c.close(); await cerrar(s); // Se cierra la app y se apaga el servidor: no hay conexión posible
+  ({ c, p } = await abrirCon(perfil, U)); await p.waitForSelector('h1');
+  let f = await recorrer(p); ok(!f.length, `Sin conexión y después de cerrarla, abren las ${rutas.length} pantallas ${f}`);
+  await ir(p, '#/buscar'); await p.fill('#q', 'memoria ram'); ok((await p.$$('#res .fila')).length > 0, 'El buscador funciona sin conexión'); 
+  await p.fill('#q', 'periferico'); ok((await p.textContent('#res')).includes('Periférico'), 'El buscador encuentra aunque falten tildes');
+  await c.close(); ({ c, p } = await abrirCon(perfil, U)); await ir(p, '#/descarga'); ok(!!(await p.$('.listo')), 'Al reabrirla otra vez sigue lista'); ok(!p.errores.length, 'Sin errores ' + p.errores);
+  ok(!afuera.length, 'No se conecta con ningún otro sitio ' + afuera); await c.close();
+}
+async function corteYActualizacion() {
+  let s = await conCorte(v1); const P = s.address().port, U = `http://localhost:${P}/app/`, perfil = path.join(T, 'p2');
+  let { c, p } = await abrirCon(perfil, U); await p.waitForSelector('h1'); await p.evaluate(() => navigator.serviceWorker.ready); await p.waitForTimeout(400);
+  s.pedidos = []; s.quedan = 3; await ir(p, '#/descarga'); await p.click('[data-bajar]'); await p.waitForSelector('text=Se cortó la descarga');
+  ok(!(await p.$('.listo')), 'Si la descarga se corta, no dice «Listo»'); const antes = new Set(s.pedidos); ok(antes.size === 3, `Se cortó con ${antes.size} archivos guardados`);
+  await c.close(); s.pedidos = []; s.quedan = Infinity; ({ c, p } = await abrirCon(perfil, U)); await ir(p, '#/descarga'); await p.waitForSelector('[data-bajar]'); await p.click('[data-bajar]'); await p.waitForSelector('.listo');
+  ok(s.pedidos.length > 0 && !s.pedidos.some(x => antes.has(x)), 'Al retomar baja solo lo que faltaba');
+  // Avance del alumno
+  await ir(p, '#/ajustes'); await p.check('input[value=oscuro]', { force: true }); await p.check('input[value=grande]', { force: true });
+  await ir(p, '#/presentacion/2'); for (let i = 0; i < 4; i++) { await p.click('[data-ir="1"]'); await p.waitForTimeout(700); }
+  await p.evaluate(() => localStorage.setItem('ntic:avance-de-prueba', 'ficha 1 leída'));
+  const guardado = () => p.evaluate(() => JSON.stringify(Object.entries(localStorage).filter(x => x[0].startsWith('ntic:')).sort())); const g1 = await guardado();
+  ok(g1.includes('["ntic:diapo:2","4"]'), 'Recuerda en qué diapositiva quedó');
+  await c.close(); s.carpeta = v2; ({ c, p } = await abrirCon(perfil, U)); await p.waitForSelector('#aviso p'); ok((await p.textContent('#aviso')).includes('material nuevo'), 'Avisa que hay material nuevo');
+  await ir(p, '#/descarga'); const n = await p.textContent('.novedad'); ok(n.includes('Cambio de prueba') && /\d+ KB/.test(n), 'Dice qué cambió y cuánto pesa: ' + n.match(/Actualizar · [^L]+/)[0]);
+  s.quedan = 1; await p.click('[data-bajar]'); await p.waitForSelector('text=Se cortó la descarga'); await c.close(); await cerrar(s);
+  ({ c, p } = await abrirCon(perfil, U)); let f = await recorrer(p); await ir(p, '#/unidad/1/explicacion');
+  ok(!f.length && !(await p.textContent('main')).includes('versión dos'), 'Con la actualización a medias, la versión anterior funciona completa sin conexión ' + f); await c.close();
+  s = await conCorte(v2, P); ({ c, p } = await abrirCon(perfil, U)); await ir(p, '#/descarga'); await p.waitForSelector('[data-bajar]'); await p.click('[data-bajar]'); await p.waitForFunction(() => document.querySelector('.listo') && document.querySelector('.listo').textContent.includes('9999.1'));
+  const g2 = new Map(JSON.parse(await guardado())); ok(JSON.parse(g1).every(([k, v]) => g2.get(k) === v), 'La actualización no borra el avance ni los ajustes');
+  const viejos = await p.evaluate(async () => { const m = await (await (await caches.open('ntic-estado')).match(new URL('./__activo', location.href).href)).json(), h = {}; m.archivos.forEach(a => h[a.h] = 1); return (await (await caches.open('ntic-archivos')).keys()).filter(k => !h[k.url.split('v=')[1]] && /unidad/.test(k.url)).length; });
+  ok(viejos === 0, 'Lo viejo se borra solo cuando lo nuevo está completo');
+  await c.close(); await cerrar(s); ({ c, p } = await abrirCon(perfil, U)); await ir(p, '#/unidad/1/explicacion'); ok((await p.textContent('main')).includes('versión dos'), 'La versión nueva funciona sin conexión'); await c.close();
+}
+async function otrosNavegadores() {
+  const s = await servir(v1), U = `http://localhost:${s.address().port}/app/`, b = await chromium.launch();
+  const ver = async (ua, h) => { const c = await b.newContext({ ...vp, userAgent: ua }); const p = await c.newPage(); await p.goto(U + h); await p.waitForSelector('h1'); await p.waitForTimeout(400); const t = await p.textContent('main'); await c.close(); return t; };
+  const ios = 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko)';
+  ok((await ver('Mozilla/5.0 (Linux; Android 8.1; moto; wv) AppleWebKit/537.36 Version/4.0 Chrome/100.0 Mobile Safari/537.36', '#/instalar')).includes('Abrir en Chrome'), 'Android dentro de otra app: ofrece abrir en Chrome');
+  ok((await ver(ios + ' Mobile/15E148', '#/instalar')).includes('Primero, abrila en el navegador'), 'iPhone dentro de otra app: pide abrir en Safari');
+  ok((await ver(ios + ' Version/17.0 Mobile/15E148 Safari/604.1', '#/descarga')).includes('Primero, agregala a inicio'), 'iPhone en Safari: pide instalar antes de descargar');
+  // Nada se sale de la pantalla en un celular de 320 px con letra muy grande
+  const c = await b.newContext({ ...vp, viewport: { width: 320, height: 568 } }), p = await c.newPage(); await p.goto(U); await p.evaluate(() => localStorage.setItem('ntic:letra', 'enorme')); await p.reload(); await p.waitForSelector('h1'); const anchas = [];
+  for (const r of rutas) { await ir(p, r); if (await p.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1)) anchas.push(r); } ok(!anchas.length, 'Pantalla de 320 px con letra muy grande: nada se corta ' + anchas);
+  await b.close(); await cerrar(s);
+}
+const R = await Promise.allSettled([sinConexion(), corteYActualizacion(), otrosNavegadores()]);
+R.forEach(r => { if (r.status === 'rejected') { mal++; console.log('✗ ' + r.reason.stack); } });
+fs.rmSync(T, { recursive: true, force: true }); console.log(mal ? `\n${mal} pruebas fallaron` : '\nTodo bien'); process.exit(mal ? 1 : 0);

@@ -1,0 +1,22 @@
+{
+  "titulo": "Inteligencia artificial y bienestar digital",
+  "cuatrimestre": 2,
+  "resumen": "Cómo aprende una IA, sus riesgos y cómo las apps captan tu atención.",
+  "fichas": [
+    {
+      "numero": 25,
+      "semana": 9,
+      "titulo": "¿Cómo aprende una máquina?"
+    },
+    {
+      "numero": 26,
+      "semana": 10,
+      "titulo": "Usar la IA con criterio"
+    },
+    {
+      "numero": 27,
+      "semana": 11,
+      "titulo": "Mi dieta digital"
+    }
+  ]
+}

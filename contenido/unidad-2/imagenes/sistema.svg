@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="dib" viewBox="0 0 320 210">
+<g class="s0"><rect x="30" y="10" width="260" height="46" rx="10"/><rect x="30" y="154" width="260" height="46" rx="10"/></g>
+<rect class="fu" x="30" y="82" width="260" height="46" rx="10"/>
+<text x="160" y="38">Vos y tus apps</text><text class="tb" x="160" y="110">Sistema operativo</text><text x="160" y="182">Hardware</text>
+<path class="ru pulso" d="M130 58v20m-5-5 5 5 5-5M190 80V60m-5 5 5-5 5 5M130 130v20m-5-5 5 5 5-5M190 152v-20m-5 5 5-5 5 5"/>
+</svg>

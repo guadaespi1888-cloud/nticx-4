@@ -1,0 +1,8 @@
+# Los materiales originales nunca se suben: el repositorio es público.
+materiales/
+node_modules/
+*.pdf
+*.docx
+*.xlsx
+*.pptx
+.DS_Store

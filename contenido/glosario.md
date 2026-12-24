@@ -1,0 +1,53 @@
+# Glosario
+
+Un término por línea, así: - **Término**: definición.
+
+- **All-in-One**: computadora de escritorio con todos los componentes dentro del cuerpo del monitor.
+- **ALU**: unidad aritmético-lógica. La parte de la CPU que hace cuentas y comparaciones.
+- **Antivirus**: programa que detecta, bloquea y elimina malware.
+- **Arquitectura de Von Neumann**: organización básica de las computadoras: CPU, memoria principal, almacenamiento y dispositivos de entrada y salida.
+- **BIOS o UEFI**: programa que pone en marcha el hardware antes de que cargue el sistema operativo.
+- **Byte**: unidad de medida digital formada por 8 bits.
+- **Bit**: la unidad mínima de información digital: un 0 o un 1.
+- **Computación**: transformación de datos en información siguiendo instrucciones paso a paso.
+- **Conectividad**: capacidad de estar conectados. Es lo que representa la X de NTICx.
+- **CPU**: Unidad Central de Proceso, o procesador. Ejecuta las instrucciones.
+- **Dato**: valor suelto, sin contexto.
+- **Fuente de alimentación**: componente que convierte la corriente alterna del enchufe en la corriente continua que usan las partes de la computadora.
+- **Pila CMOS**: pila de la placa madre que mantiene la hora y la configuración con el equipo apagado.
+- **Alfabetización digital**: conjunto de saberes técnicos, informacionales y ciudadanos para usar la tecnología con criterio.
+- **GB (gigabyte)**: unidad de capacidad. En la materia usamos 1 GB = 1.024 MB.
+- **GPU**: unidad de procesamiento gráfico. Procesa imágenes, video y gráficos.
+- **Hardware**: la parte física de un sistema informático, lo que se puede tocar.
+- **HDD**: disco rígido. Guarda archivos en discos magnéticos que giran.
+- **Información**: datos procesados que tienen contexto y sentido.
+- **Informática**: ciencia que estudia el tratamiento automático de la información.
+- **Infoware**: la información en sí, el contenido: videos, documentos, sitios web, bases de datos.
+- **Innovación**: mejora o transformación de una tecnología que ya existía.
+- **Malware**: software creado para dañar un equipo o infiltrarse en él.
+- **Mantenimiento correctivo**: el que se hace después de una falla, para reparar.
+- **Mantenimiento preventivo**: el que se hace antes, para evitar fallas.
+- **Netbook**: computadora portátil muy compacta, pensada para tareas básicas.
+- **Notebook**: computadora portátil más potente que una netbook. También se la llama laptop.
+- **NTICx**: Nuevas Tecnologías de la Información y la Conectividad.
+- **Ofimática**: herramientas informáticas para tareas de oficina.
+- **PC de escritorio**: computadora fija formada por partes separadas: gabinete, monitor, teclado y mouse.
+- **Periférico**: dispositivo que permite recibir, mostrar, guardar o transmitir información.
+- **Placa madre**: circuito principal que conecta todos los componentes.
+- **RAM**: memoria de trabajo. Guarda lo que se usa en el momento y se borra al cortar la energía.
+- **Ransomware**: malware que secuestra archivos y pide un pago para devolverlos.
+- **Registros**: memoria muy pequeña y rápida dentro de la CPU.
+- **ROM**: memoria que conserva las instrucciones de arranque aunque se apague el equipo.
+- **Sistema operativo**: programa principal que administra el equipo y permite usar los demás programas.
+- **Software**: los programas y las instrucciones de un sistema informático.
+- **Software libre**: software cuyo código se puede usar, estudiar, modificar y compartir.
+- **Software propietario**: software de código cerrado, controlado por una empresa.
+- **Spyware**: malware que espía lo que hacés sin que te enteres.
+- **SSD**: disco de estado sólido. No tiene partes móviles y es más rápido que un HDD.
+- **Técnica**: conjunto de procedimientos y habilidades para hacer una tarea.
+- **Tecnología**: aplicación del conocimiento científico y la técnica para resolver problemas o cubrir necesidades.
+- **Telemática**: unión de las telecomunicaciones y la informática para enviar y recibir datos a distancia.
+- **TIC**: Tecnologías de la Información y la Comunicación.
+- **Troyano**: malware que se disfraza de programa útil.
+- **Unidad de control**: la parte de la CPU que coordina las operaciones.
+- **Virus**: malware que se copia dentro de otros programas y daña archivos.

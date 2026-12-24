@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="dib" viewBox="0 0 320 150">
+<g class="antes"><text class="g" x="160" y="92">25</text><text class="c" x="160" y="125">¿25 qué?</text></g>
+<g class="luego"><rect class="s" x="30" y="14" width="260" height="96" rx="14"/><circle class="fu" cx="78" cy="62" r="17"/><path class="ru" d="M78 34v-7M78 97v-7M50 62h-7M113 62h-7M58 42l-5-5M103 87l-5-5M98 42l5-5M53 87l5-5"/><text class="g" x="195" y="79">25 °C</text><text x="160" y="136">Hoy salís sin campera</text></g>
+</svg>

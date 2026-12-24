@@ -1,0 +1,28 @@
+{
+  "titulo": "El lenguaje de las máquinas",
+  "cuatrimestre": 1,
+  "resumen": "Sistema binario, unidades de medida, señales y digitalización.",
+  "fichas": [
+    {
+      "numero": 9,
+      "semana": 10,
+      "titulo": "Ceros y unos"
+    },
+    {
+      "numero": 10,
+      "semana": 11,
+      "titulo": "¿Cuánto entra?"
+    },
+    {
+      "numero": 11,
+      "semana": 12,
+      "titulo": "¿Analógica o digital?"
+    },
+    {
+      "numero": 12,
+      "semana": 13,
+      "titulo": "Digitalizar paso a paso",
+      "evaluable": true
+    }
+  ]
+}

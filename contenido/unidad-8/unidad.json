@@ -1,0 +1,34 @@
+{
+  "titulo": "Planilla de cálculo y proyecto final",
+  "cuatrimestre": 2,
+  "resumen": "Fórmulas, funciones, gráficos y el proyecto «Radiografía digital del curso».",
+  "fichas": [
+    {
+      "numero": 28,
+      "semana": 12,
+      "titulo": "Kiosco escolar"
+    },
+    {
+      "numero": 29,
+      "semana": 13,
+      "titulo": "Calificaciones y gastos del mes",
+      "evaluable": true
+    },
+    {
+      "numero": 30,
+      "semana": 14,
+      "titulo": "Preguntamos al curso"
+    },
+    {
+      "numero": 31,
+      "semana": 15,
+      "titulo": "Los datos hablan",
+      "evaluable": true
+    },
+    {
+      "numero": 32,
+      "semana": 16,
+      "titulo": "Autoevaluación"
+    }
+  ]
+}

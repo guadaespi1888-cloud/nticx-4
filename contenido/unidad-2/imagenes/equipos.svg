@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="dib" viewBox="0 0 320 250">
+<g class="s0"><rect x="52" y="28" width="56" height="38" rx="4"/><rect x="198" y="14" width="84" height="54" rx="4"/><rect x="26" y="146" width="70" height="48" rx="4"/><rect x="108" y="138" width="34" height="70" rx="4"/><rect x="196" y="140" width="88" height="58" rx="4"/></g>
+<g class="l"><rect x="52" y="28" width="56" height="38" rx="4"/><path d="M46 70h68l4 8H42zM198 14h84v54h-84zM190 72h100l6 10H184zM26 146h70v48H26zM54 194v10M44 206h34M108 138h34v70h-34zM116 148h18M116 156h18M125 192h.1M196 140h88v58h-88zM196 186h88M232 198l-6 12h28l-6-12"/></g>
+<text x="80" y="102">Netbook</text><text x="240" y="102">Notebook</text><text x="84" y="232">PC de escritorio</text><text x="240" y="232">All-in-One</text>
+</svg>

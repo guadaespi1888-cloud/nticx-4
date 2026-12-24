@@ -1,0 +1,33 @@
+{
+  "titulo": "Redes, internet y trabajo colaborativo",
+  "cuatrimestre": 1,
+  "resumen": "Tipos de redes, dispositivos, topologías, la nube y el trabajo en Drive.",
+  "fichas": [
+    {
+      "numero": 13,
+      "semana": 14,
+      "titulo": "¿Qué es una red?"
+    },
+    {
+      "numero": 14,
+      "semana": 15,
+      "titulo": "Topologías"
+    },
+    {
+      "numero": 15,
+      "semana": 16,
+      "titulo": "Trabajar en la nube"
+    },
+    {
+      "numero": 16,
+      "semana": 17,
+      "titulo": "TP integrador",
+      "evaluable": true
+    },
+    {
+      "numero": 17,
+      "semana": 18,
+      "titulo": "Autoevaluación"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "titulo": "Ciberseguridad",
+  "cuatrimestre": 2,
+  "resumen": "Malware, defensas, estafas, cuentas seguras y qué hacer ante un incidente.",
+  "fichas": [
+    {
+      "numero": 18,
+      "semana": 1,
+      "titulo": "Los intrusos"
+    },
+    {
+      "numero": 19,
+      "semana": 2,
+      "titulo": "Mi equipo protegido"
+    },
+    {
+      "numero": 20,
+      "semana": 3,
+      "titulo": "¿Premio o trampa?"
+    },
+    {
+      "numero": 21,
+      "semana": 4,
+      "titulo": "Mis cuentas seguras"
+    },
+    {
+      "numero": 22,
+      "semana": 5,
+      "titulo": "Equipo de respuesta",
+      "evaluable": true
+    }
+  ],
+  "ayuda": true
+}

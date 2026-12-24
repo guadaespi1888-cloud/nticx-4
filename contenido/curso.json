@@ -1,0 +1,289 @@
+{
+  "titulo": "NTICx 4.º año",
+  "ciclo": 2027,
+  "fechasConfirmadas": false,
+  "cuatrimestres": [
+    {
+      "numero": 1,
+      "lunesSemana1": "2027-03-08",
+      "lunesSinClase": [],
+      "semanas": [
+        {
+          "tema": "Técnica, tecnología e innovación",
+          "unidad": 1,
+          "ficha": 1
+        },
+        {
+          "tema": "De TIC a NTICx. Dato e información",
+          "unidad": 1,
+          "ficha": 2
+        },
+        {
+          "tema": "Hardware, software e infoware",
+          "unidad": 1,
+          "ficha": 3
+        },
+        {
+          "tema": "Proceso computacional y CPU",
+          "unidad": 2,
+          "ficha": 4
+        },
+        {
+          "tema": "Memorias, placa madre y periféricos",
+          "unidad": 2,
+          "ficha": 5
+        },
+        {
+          "tema": "Tipos de computadoras",
+          "unidad": 2,
+          "ficha": 6
+        },
+        {
+          "tema": "Sistema operativo y malware",
+          "unidad": 2,
+          "ficha": 7
+        },
+        {
+          "tema": "Mantenimiento preventivo",
+          "unidad": 2,
+          "ficha": 8
+        },
+        {
+          "tema": "Pre-informe: evaluación de las unidades 1 y 2",
+          "unidad": 2,
+          "evaluacion": true
+        },
+        {
+          "tema": "Sistema binario: decimal a binario",
+          "unidad": 3,
+          "ficha": 9
+        },
+        {
+          "tema": "Binario a decimal. Unidades de medida",
+          "unidad": 3,
+          "ficha": 10
+        },
+        {
+          "tema": "Señales analógicas y digitales",
+          "unidad": 3,
+          "ficha": 11
+        },
+        {
+          "tema": "Digitalización",
+          "unidad": 3,
+          "ficha": 12
+        },
+        {
+          "tema": "Redes: tipos y dispositivos",
+          "unidad": 4,
+          "ficha": 13
+        },
+        {
+          "tema": "Topologías, internet y la nube",
+          "unidad": 4,
+          "ficha": 14
+        },
+        {
+          "tema": "Trabajo colaborativo en Drive. Empieza el TP",
+          "unidad": 4,
+          "ficha": 15
+        },
+        {
+          "tema": "TP integrador «Del bit a la red»",
+          "unidad": 4,
+          "ficha": 16
+        },
+        {
+          "tema": "Exposición y cierre del cuatrimestre",
+          "unidad": 4,
+          "ficha": 17
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "lunesSemana1": "2027-08-09",
+      "lunesSinClase": [],
+      "semanas": [
+        {
+          "tema": "Qué es la ciberseguridad. Malware",
+          "unidad": 5,
+          "ficha": 18
+        },
+        {
+          "tema": "Defensas y copias de seguridad",
+          "unidad": 5,
+          "ficha": 19
+        },
+        {
+          "tema": "Ingeniería social y phishing",
+          "unidad": 5,
+          "ficha": 20
+        },
+        {
+          "tema": "Contraseñas, verificación en dos pasos y navegación segura",
+          "unidad": 5,
+          "ficha": 21
+        },
+        {
+          "tema": "Simulacro de respuesta ante incidentes",
+          "unidad": 5,
+          "ficha": 22
+        },
+        {
+          "tema": "Huella digital. Grooming, sexting y ciberbullying",
+          "unidad": 6,
+          "ficha": 23
+        },
+        {
+          "tema": "Convivencia digital, leyes y dónde pedir ayuda",
+          "unidad": 6,
+          "ficha": 24
+        },
+        {
+          "tema": "Pre-informe: evaluación de las unidades 5 y 6",
+          "unidad": 6,
+          "evaluacion": true
+        },
+        {
+          "tema": "Qué es la IA y cómo aprende",
+          "unidad": 7,
+          "ficha": 25
+        },
+        {
+          "tema": "Riesgos de la IA: deepfakes y estafas",
+          "unidad": 7,
+          "ficha": 26
+        },
+        {
+          "tema": "Tecnología persuasiva y documental",
+          "unidad": 7,
+          "ficha": 27
+        },
+        {
+          "tema": "Planilla: fórmulas y funciones",
+          "unidad": 8,
+          "ficha": 28
+        },
+        {
+          "tema": "Función SI y gráficos",
+          "unidad": 8,
+          "ficha": 29
+        },
+        {
+          "tema": "Proyecto: la encuesta",
+          "unidad": 8,
+          "ficha": 30
+        },
+        {
+          "tema": "Proyecto: análisis y presentación",
+          "unidad": 8,
+          "ficha": 31
+        },
+        {
+          "tema": "Exposición y cierre del año",
+          "unidad": 8,
+          "ficha": 32
+        }
+      ]
+    }
+  ],
+  "trabajos": [
+    {
+      "numero": 1,
+      "cuatrimestre": 1,
+      "semana": 6,
+      "titulo": "Cuadro comparativo de tipos de computadoras",
+      "modalidad": "Individual",
+      "entrega": "Ficha 6, en papel"
+    },
+    {
+      "numero": 2,
+      "cuatrimestre": 1,
+      "semana": 8,
+      "titulo": "Protocolo de mantenimiento preventivo",
+      "modalidad": "Grupal, 3 o 4",
+      "entrega": "Classroom"
+    },
+    {
+      "numero": 3,
+      "cuatrimestre": 1,
+      "semana": 9,
+      "titulo": "Evaluación escrita de las unidades 1 y 2",
+      "modalidad": "Individual",
+      "entrega": "En clase"
+    },
+    {
+      "numero": 4,
+      "cuatrimestre": 1,
+      "semana": 13,
+      "titulo": "Práctica integradora de binario y señales",
+      "modalidad": "Individual",
+      "entrega": "Ficha 12, en papel"
+    },
+    {
+      "numero": 5,
+      "cuatrimestre": 1,
+      "semana": 17,
+      "titulo": "TP integrador «Del bit a la red»",
+      "modalidad": "Grupal, 3 o 4",
+      "entrega": "Classroom. Exposición en la semana 18"
+    },
+    {
+      "numero": 6,
+      "cuatrimestre": 1,
+      "semana": 18,
+      "titulo": "Cuadernillo del 1.er cuatrimestre",
+      "modalidad": "Individual",
+      "entrega": "Papel"
+    },
+    {
+      "numero": 7,
+      "cuatrimestre": 2,
+      "semana": 5,
+      "titulo": "Simulacro «Equipo de respuesta»",
+      "modalidad": "Grupal, 3 o 4",
+      "entrega": "Ficha 22 y foto en Classroom"
+    },
+    {
+      "numero": 8,
+      "cuatrimestre": 2,
+      "semana": 7,
+      "titulo": "Investigación «Peligros en línea»",
+      "modalidad": "Grupal, 3 o 4",
+      "entrega": "Classroom"
+    },
+    {
+      "numero": 9,
+      "cuatrimestre": 2,
+      "semana": 8,
+      "titulo": "Evaluación escrita de las unidades 5 y 6",
+      "modalidad": "Individual",
+      "entrega": "En clase"
+    },
+    {
+      "numero": 10,
+      "cuatrimestre": 2,
+      "semana": 13,
+      "titulo": "Libro de planilla de cálculo",
+      "modalidad": "En parejas",
+      "entrega": "Classroom"
+    },
+    {
+      "numero": 11,
+      "cuatrimestre": 2,
+      "semana": 15,
+      "titulo": "Proyecto «Radiografía digital del curso»",
+      "modalidad": "Grupal, 3 o 4",
+      "entrega": "Classroom. Exposición en la semana 16"
+    },
+    {
+      "numero": 12,
+      "cuatrimestre": 2,
+      "semana": 16,
+      "titulo": "Cuadernillo del 2.º cuatrimestre",
+      "modalidad": "Individual",
+      "entrega": "Papel"
+    }
+  ]
+}
