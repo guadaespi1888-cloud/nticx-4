@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="dib" viewBox="0 0 320 215">
+<rect class="s" x="125" y="45" width="70" height="126" rx="8"/><rect class="l n" x="125" y="45" width="70" height="126" rx="8"/><path class="l" d="M155.0 163h10"/>
+<text x="160" y="22">¿Qué hay adentro?</text>
+<rect class="s" x="14" y="42" width="84" height="34" rx="10"/><rect class="l n" x="14" y="42" width="84" height="34" rx="10"/><text x="56" y="64" class="c">fotos</text>
+<rect class="s" x="14" y="92" width="84" height="34" rx="10"/><rect class="l n" x="14" y="92" width="84" height="34" rx="10"/><text x="56" y="114" class="c">chats</text>
+<rect class="s" x="14" y="142" width="84" height="34" rx="10"/><rect class="l n" x="14" y="142" width="84" height="34" rx="10"/><text x="56" y="164" class="c">tareas</text>
+<rect class="s" x="222" y="42" width="84" height="34" rx="10"/><rect class="l n" x="222" y="42" width="84" height="34" rx="10"/><text x="264" y="64" class="c">contactos</text>
+<rect class="s" x="222" y="92" width="84" height="34" rx="10"/><rect class="l n" x="222" y="92" width="84" height="34" rx="10"/><text x="264" y="114" class="c">cuentas</text>
+<rect class="s" x="222" y="142" width="84" height="34" rx="10"/><rect class="l n" x="222" y="142" width="84" height="34" rx="10"/><text x="264" y="164" class="c">claves</text>
+<path class="l d" d="M100 59h22M100 109h22M100 159h22M220 59h-22M220 109h-22M220 159h-22"/>
+</svg>

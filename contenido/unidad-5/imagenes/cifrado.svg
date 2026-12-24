@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="dib" viewBox="0 0 320 170">
+<path class="s" d="M30 20h26l12 12v40H30z"/><path class="l" d="M30 20h26l12 12v40H30z"/>
+<path class="s" d="M100 20h26l12 12v40H100z"/><path class="l" d="M100 20h26l12 12v40H100z"/>
+<path class="s" d="M170 20h26l12 12v40H170z"/><path class="l" d="M170 20h26l12 12v40H170z"/>
+<path class="s" d="M240 20h26l12 12v40H240z"/><path class="l" d="M240 20h26l12 12v40H240z"/>
+<g class="antes"><path class="l" d="M41 44v-7a8 8 0 0 1 16 0v7"/><rect class="fu" x="36" y="44" width="26" height="20" rx="4"/><path class="l" d="M111 44v-7a8 8 0 0 1 16 0v7"/><rect class="fu" x="106" y="44" width="26" height="20" rx="4"/><path class="l" d="M181 44v-7a8 8 0 0 1 16 0v7"/><rect class="fu" x="176" y="44" width="26" height="20" rx="4"/><path class="l" d="M251 44v-7a8 8 0 0 1 16 0v7"/><rect class="fu" x="246" y="44" width="26" height="20" rx="4"/><text x="160" y="104">«Tus archivos fueron cifrados»</text><text x="160" y="126" class="c">Piden plata para devolverlos.</text><text x="160" y="146" class="c">Pagar no garantiza recuperarlos.</text></g>
+<g class="luego"><path class="ru" d="M40 52l7 8 12-14"/><path class="ru" d="M110 52l7 8 12-14"/><path class="ru" d="M180 52l7 8 12-14"/><path class="ru" d="M250 52l7 8 12-14"/><text x="160" y="104">La copia te salva</text><text x="160" y="126" class="c">Los archivos vuelven desde</text><text x="160" y="146" class="c">otro lugar.</text></g>
+</svg>

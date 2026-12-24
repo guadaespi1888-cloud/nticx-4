@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="dib" viewBox="0 0 320 200">
+<rect class="s" x="10" y="14" width="180" height="110" rx="10"/><rect class="l n" x="10" y="14" width="180" height="110" rx="10"/>
+<text x="100" y="142" class="c">ejemplos que vio</text>
+<rect class="s" x="220" y="40" width="88" height="60" rx="10"/><rect class="l n" x="220" y="40" width="88" height="60" rx="10"/>
+<text x="264" y="142" class="c">foto nueva</text>
+<path class="fu" d="M249 63c-2 24 26 28 32 6l-3-3c-7 9-22 8-25-4z"/>
+<path class="l" d="M192 70H216m-6-5 6 5-6 5"/>
+<circle class="fu" cx="45" cy="45" r="13"/><circle class="l n" cx="45" cy="45" r="13"/><path class="l" d="M45 32c0-6 3-8 6-9"/>
+<circle class="fu" cx="85" cy="45" r="13"/><circle class="l n" cx="85" cy="45" r="13"/><path class="l" d="M85 32c0-6 3-8 6-9"/>
+<circle class="fu" cx="125" cy="45" r="13"/><circle class="l n" cx="125" cy="45" r="13"/><path class="l" d="M125 32c0-6 3-8 6-9"/>
+<g class="antes"><text x="160" y="180">«Es una manzana». Se equivoca.</text></g>
+<g class="luego"><path class="fu" d="M145 36c-2 24 26 28 32 6l-3-3c-7 9-22 8-25-4z"/><path class="fu" d="M30 83c-2 24 26 28 32 6l-3-3c-7 9-22 8-25-4z"/><circle class="s" cx="85" cy="92" r="13"/><circle class="l n" cx="85" cy="92" r="13"/><path class="l" d="M85 79c0-6 3-8 6-9"/><path class="fu" d="M110 83c-2 24 26 28 32 6l-3-3c-7 9-22 8-25-4z"/><circle class="fu" cx="160" cy="92" r="13"/><circle class="l n" cx="160" cy="92" r="13"/><path class="l" d="M160 79c0-6 3-8 6-9"/><text x="160" y="180">«Es una banana». Acierta.</text></g>
+</svg>
