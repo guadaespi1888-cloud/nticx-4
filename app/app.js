@@ -375,6 +375,7 @@ function explicacion(n, sec) {
 }
 
 var deFicha = function (num) { return curso.unidades.filter(function (x) { return x.fichas.some(function (f) { return f.numero === num; }); })[0]; };
+var alTema = function (u, t) { return '<a class="boton suave" href="#/unidad/' + u.numero + (u.explicacion ? '/explicacion">' + t : '">Ver la unidad') + '</a>'; };
 function ficha(num) {
   var u = deFicha(num);
   if (!u) return noEsta();
@@ -382,8 +383,8 @@ function ficha(num) {
     var f = d.fichas.filter(function (x) { return x.numero === num; })[0];
     if (!f.html) return unidad(u.numero);
     var sig = d.fichas.filter(function (x) { return x.numero === num + 1 && x.html; })[0];
-    poner({ html: '<article class="texto ficha"><header class="tapa"><span class="numero" aria-hidden="true">' + dos(num) + '</span><div><p class="de">Ficha ' + num + ' · Semana ' + f.semana + (f.evaluable ? ' ' + chip('Se evalúa', 'ev') : '') + '</p><h1>' + esc(f.titulo) + '</h1></div></header>' + f.html +
-      '<div class="sigue">' + (sig ? '<a class="boton" href="#/ficha/' + sig.numero + '">Ficha ' + sig.numero + ': ' + esc(sig.titulo) + '</a>' : '') + '<a class="boton suave" href="#/unidad/' + u.numero + '/explicacion">Releer la explicación</a></div></article>',
+    poner({ html: '<article class="texto ficha"><header class="tapa"><span class="numero" aria-hidden="true">' + dos(num) + '</span><div><p class="de">Ficha ' + num + ' · Semana ' + f.semana + (f.evaluable ? ' ' + chip('Se evalúa', 'ev') : '') + '</p><h1>' + esc(f.titulo) + '</h1></div></header>' + (u.ayuda ? botonAyuda : '') + f.html +
+      '<div class="sigue">' + (sig ? '<a class="boton" href="#/ficha/' + sig.numero + '">Ficha ' + sig.numero + ': ' + esc(sig.titulo) + '</a>' : '') + alTema(u, 'Releer la explicación') + '</div></article>',
       titulo: 'Ficha ' + num, lugar: 'Ficha ' + num, unidad: u.numero, volver: '#/fichas', menu: '#/fichas' });
   });
 }
@@ -396,9 +397,9 @@ function actividad(num) {
     if (!f.html) return unidad(u.numero);
     var P = f.html.split(/(?=<h2>)/), intro = P[0].indexOf('<h2>') === 0 ? '' : P.shift();
     var cuerpo = P.filter(function (x) { return !/^<h2>(La idea en pocas líneas|Para empezar|Para cerrar)</.test(x); }).join('');
-    poner({ html: '<article class="texto ficha"><header class="tapa"><span class="emblema" aria-hidden="true">' + ico('actividades') + '</span><div><p class="chips">' + chipTipo(f) + chip('Unidad ' + u.numero) + '</p><h1>' + esc(f.titulo) + '</h1></div></header>' +
+    poner({ html: '<article class="texto ficha"><header class="tapa"><span class="emblema" aria-hidden="true">' + ico('actividades') + '</span><div><p class="chips">' + chipTipo(f) + chip('Unidad ' + u.numero) + '</p><h1>' + esc(f.titulo) + '</h1></div></header>' + (u.ayuda ? botonAyuda : '') +
       '<div class="previa"><section><h2>Objetivo</h2><p>' + esc(f.objetivo || f.resumen) + '</p></section>' + (f.recursos ? '<section><h2>Qué necesitás</h2><ul>' + f.recursos.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></section>' : '') + '</div>' +
-      intro.replace(/^<aside class="nota"><strong>[^<]*<\/strong><p>.*?<\/p><\/aside>/, '') + cuerpo + '<div class="sigue"><a class="boton" href="#/ficha/' + num + '">Abrir la ficha ' + num + ' completa</a><a class="boton suave" href="#/unidad/' + u.numero + '/explicacion">Leer el tema</a></div></article>',
+      intro.replace(/^<aside class="nota"><strong>[^<]*<\/strong><p>.*?<\/p><\/aside>/, '') + cuerpo + '<div class="sigue"><a class="boton" href="#/ficha/' + num + '">Abrir la ficha ' + num + ' completa</a>' + alTema(u, 'Leer el tema') + '</div></article>',
       titulo: f.titulo, lugar: 'Actividad', unidad: u.numero, volver: '#/actividades', menu: '#/actividades' });
   });
 }

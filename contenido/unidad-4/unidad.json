@@ -8,14 +8,20 @@
       "semana": 14,
       "titulo": "¿Qué es una red?",
       "tipo": "practica",
-      "resumen": "Tipos de redes y los dispositivos que las hacen funcionar."
+      "resumen": "Los componentes de la red de la escuela y el orden de colores de un cable.",
+      "recursos": [
+        "Cuadernillo"
+      ]
     },
     {
       "numero": 14,
       "semana": 15,
       "titulo": "Topologías",
       "tipo": "practica",
-      "resumen": "Estrella, bus, anillo y malla: ventajas, desventajas y cuál elegir."
+      "resumen": "Estrella, bus, anillo y malla, y el caso de un hospital.",
+      "recursos": [
+        "Cuadernillo"
+      ]
     },
     {
       "numero": 15,

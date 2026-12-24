@@ -1,9 +1,9 @@
 [
   {
-    "titulo": "Ya están las unidades 1 y 2",
-    "texto": "Tenés la lectura, la presentación y las fichas 1 a 8. Las otras unidades se suman durante el año.",
-    "enlace": "#/fichas",
-    "boton": "Ver las fichas"
+    "titulo": "Las fichas ya tienen las actividades del cuadernillo",
+    "texto": "Las 10 actividades están repartidas en la ficha de su tema, con el mismo número de consigna.",
+    "enlace": "#/actividades",
+    "boton": "Ver las actividades"
   },
   {
     "titulo": "Las fechas son orientativas",

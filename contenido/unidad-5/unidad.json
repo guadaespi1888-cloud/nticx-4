@@ -22,7 +22,10 @@
       "semana": 3,
       "titulo": "¿Premio o trampa?",
       "tipo": "practica",
-      "resumen": "Cómo reconocer una estafa: phishing, códigos de verificación, QR y perfiles falsos."
+      "resumen": "Dos mensajes sospechosos: señales de alerta y qué hacer.",
+      "recursos": [
+        "Cuadernillo"
+      ]
     },
     {
       "numero": 21,

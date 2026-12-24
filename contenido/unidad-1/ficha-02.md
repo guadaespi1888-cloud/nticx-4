@@ -1,32 +1,40 @@
 :::nota Qué vas a lograr
-Explicar qué cambia cuando un dato se convierte en información, y usar bien las palabras computación, informática, telemática y ofimática.
+Diferenciar un dato de una información, y evaluar si una fuente es confiable.
 :::
 
 ## Para empezar
 
-Compará «25» con «La temperatura es de 25 grados». ¿Qué podés decidir con la segunda frase que no podías decidir con la primera?
+«25» y «La temperatura es de 25 grados»: ¿qué cambia?
 
-## La idea en pocas líneas
+## Actividad 1 del cuadernillo
 
-- **Dato**: un valor suelto, sin contexto.
-- **Información**: datos procesados que tienen sentido para alguien.
-- **NTICx**: la X representa la conectividad.
+:::nota Para repasar
+**NTICx**: la «X» es la conectividad. **Dato**: valor aislado («25»); **información**: datos con significado («hoy hace 25 °C»).
+:::
 
-## Actividades
+### 3 · Marcá D (dato) o I (información).
 
-1. Estos son datos sueltos: `1816`, `rojo`, `38,5`. Agregale contexto a cada uno para que se convierta en información.
-2. Elegí uno de los tres y dale un segundo contexto, bien distinto del primero.
-3. Abrí una app que uses todos los días. Anotá dos datos que muestra y qué información te dan.
-4. Escribí un ejemplo propio de computación, uno de informática, uno de telemática y uno de ofimática.
-5. Explicale a alguien de tu casa, en dos oraciones, qué quiere decir la X de NTICx. Copiá esas dos oraciones en la carpeta.
+| Expresión | D / I |
+|---|---|
+| «36,5» | |
+| «Tu temperatura es 36,5 °C» | |
+| «Martes» | |
+| «La evaluación es el martes» | |
 
-## ¿Le creés a esta página?
+La segunda parte de esta consigna está en la [ficha 3](#/ficha/3).
 
-Buscá dos artículos sobre un mismo tema tecnológico, por ejemplo, el uso de celulares en la escuela. Este paso **necesita internet**: si no tenés, usá dos notas de diarios o revistas en papel.
+### 5 · Evaluación de fuentes. Buscá dos artículos sobre un mismo tema tecnológico (por ejemplo, el uso de celulares en la escuela) y completá. Después, justificá cuál usarías para un trabajo escolar.
 
-1. De cada artículo anotá: título y sitio, autor, fecha, fuentes que cita e intención (informar, vender u opinar).
-2. ¿Cuál elegirías para un trabajo escolar? Justificá con dos de esos datos.
+| | Artículo 1 | Artículo 2 |
+|---|---|---|
+| Título y sitio | | |
+| Autor | | |
+| Fecha | | |
+| Fuentes que cita | | |
+| Intención (informar, vender, opinar) | | |
 
-## Para cerrar
+¿Cuál elegirías y por qué?
 
-Completá: «Un dato se convierte en información cuando…».
+:::nota Necesita internet
+Para buscar los artículos necesitás conexión. El resto de la ficha la hacés sin datos.
+:::

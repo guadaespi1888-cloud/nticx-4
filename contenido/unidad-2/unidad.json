@@ -18,7 +18,7 @@
       "semana": 5,
       "titulo": "Auditoría de un equipo",
       "tipo": "investigacion",
-      "resumen": "Una auditoría en grupo de un equipo del laboratorio y la capacidad de tu celular.",
+      "resumen": "Cada componente con su función, y la auditoría de un equipo del laboratorio.",
       "recursos": [
         "Equipo del laboratorio, desenchufado",
         "Carpeta",
@@ -31,10 +31,10 @@
       "titulo": "Cuatro equipos, cuatro usos",
       "evaluable": true,
       "tipo": "evaluacion",
-      "resumen": "Un cuadro para comparar netbook, notebook, PC de escritorio y All-in-One.",
+      "resumen": "Un cuadro comparativo de cuatro equipos y tres casos para resolver.",
       "recursos": [
         "Cuadernillo",
-        "Guía «Tipos de computadoras y sus partes», en Classroom"
+        "Guía «Tipos de computadoras y sus partes»"
       ]
     },
     {
@@ -42,10 +42,10 @@
       "semana": 7,
       "titulo": "El sistema operativo y los intrusos",
       "tipo": "investigacion",
-      "resumen": "Qué hace un sistema operativo, software propietario y libre, y primer contacto con el malware.",
+      "resumen": "El sistema operativo de tu celular y el de tu computadora.",
       "recursos": [
         "Celular",
-        "Una computadora",
+        "Computadora",
         "Carpeta"
       ]
     },
@@ -55,8 +55,9 @@
       "titulo": "Protocolo de mantenimiento",
       "evaluable": true,
       "tipo": "evaluacion",
-      "resumen": "Un protocolo escrito en grupo para mantener una PC sin riesgos.",
+      "resumen": "Ocho tareas de mantenimiento preventivo, las fases de una limpieza y el protocolo en grupo.",
       "recursos": [
+        "Cuadernillo",
         "Grupo de 3 o 4",
         "Documento compartido en Drive"
       ]

@@ -8,7 +8,7 @@
       "semana": 1,
       "titulo": "¿Técnica, tecnología o innovación?",
       "tipo": "practica",
-      "resumen": "Las diferencias entre técnica, tecnología e innovación, tus saberes digitales y las normas de seguridad del curso.",
+      "resumen": "Técnica, tecnología e innovación, tus tres saberes digitales y las normas de seguridad del curso.",
       "recursos": [
         "Carpeta"
       ]
@@ -18,11 +18,10 @@
       "semana": 2,
       "titulo": "Del dato a la información",
       "tipo": "practica",
-      "resumen": "Qué cambia cuando un dato suma contexto, y cómo elegir una fuente confiable.",
+      "resumen": "Dato o información, y cómo evaluar dos fuentes sobre un mismo tema.",
       "recursos": [
         "Carpeta",
-        "Celular",
-        "Dos artículos, en internet o en papel"
+        "Dos artículos: necesitás internet para buscarlos"
       ]
     },
     {
@@ -30,11 +29,10 @@
       "semana": 3,
       "titulo": "Mi vida conectada",
       "tipo": "practica",
-      "resumen": "El hardware, el software y el infoware de tus dispositivos, y la encuesta «Mi vida conectada».",
+      "resumen": "Hardware, software o infoware, y la encuesta «Mi vida conectada».",
       "recursos": [
         "Carpeta",
-        "Celular",
-        "Internet, solo para la encuesta"
+        "Celular con internet, solo para la encuesta"
       ]
     }
   ],

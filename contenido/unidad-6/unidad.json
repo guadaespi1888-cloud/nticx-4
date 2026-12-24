@@ -9,14 +9,21 @@
       "titulo": "Investigación colaborativa",
       "evaluable": true,
       "tipo": "investigacion",
-      "resumen": "Grooming, sexting o ciberbullying: una investigación en grupo en un documento compartido."
+      "resumen": "Un protocolo sobre grooming, sexting o ciberbullying.",
+      "recursos": [
+        "Cuadernillo",
+        "Una fuente oficial: necesitás internet para consultarla"
+      ]
     },
     {
       "numero": 24,
       "semana": 7,
       "titulo": "Convivencia digital",
       "tipo": "practica",
-      "resumen": "Los roles, qué dice la ley, dónde pedir ayuda y los acuerdos del curso."
+      "resumen": "Qué puede hacer quien ve una burla en un grupo y quien lo administra.",
+      "recursos": [
+        "Cuadernillo"
+      ]
     }
   ],
   "ayuda": true

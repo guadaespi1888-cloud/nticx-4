@@ -121,6 +121,10 @@ th,td{padding:12px 14px;text-align:left;vertical-align:top;border-top:1px solid 
 .red{white-space:nowrap;font-size:.78rem;color:var(--sec)}
 @media (max-width:600px){table,tbody,tr,th,td{display:block}thead{display:none}tr{padding:14px 16px}tr+tr{border-top:1px solid var(--linea)}th,td{padding:0;border:0}tbody th{font-size:1.05rem;color:var(--u)}td{margin-top:6px}td:before{content:attr(data-t);display:block;font-size:.8rem;font-weight:600;color:var(--sec)}}
 
+/* Casilleros para completar en papel */
+td:empty{height:2.6em}@media (min-width:601px){.ficha td,.ficha th+th{border-left:1px solid var(--linea)}}.texto h3+ul{margin-top:.7rem}thead th:empty{background:var(--u)}.texto h3{line-height:1.4;font-family:inherit;font-size:1.05rem;margin-top:1.8rem}
+@media (max-width:600px){td:empty{display:flex;align-items:flex-end;height:auto;min-height:2.3em;border-bottom:1px dashed var(--sec)}td:empty:before{padding-bottom:3px}}
+
 /* Dibujos del material */
 figure{margin:1.4rem 0}figure img,.dib{display:block;width:100%;max-width:480px;height:auto;margin:0 auto}
 .dib .fu{fill:var(--u)}.dib .s,.dib .s0>*{fill:var(--us)}.dib .l,.dib .l>*,.dib .ru,.dib .ru>*,.dib .lt{fill:none;stroke-linecap:round;stroke-linejoin:round}

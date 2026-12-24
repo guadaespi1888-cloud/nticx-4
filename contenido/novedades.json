@@ -1,5 +1,13 @@
 [
   {
+    "version": "2027.4",
+    "fecha": "2026-12-24",
+    "cambios": [
+      "Las fichas ahora tienen las consignas del cuadernillo.",
+      "Se suman fichas de las unidades 3 a 8 con sus actividades."
+    ]
+  },
+  {
     "version": "2027.3",
     "fecha": "2026-12-24",
     "cambios": [

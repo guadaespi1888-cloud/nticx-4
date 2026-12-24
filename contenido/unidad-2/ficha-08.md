@@ -1,44 +1,43 @@
 :::nota Qué vas a lograr
-Escribir en grupo un protocolo claro para que cualquiera pueda hacer el mantenimiento preventivo de una PC sin riesgos.
+Planificar el mantenimiento preventivo de una PC y escribir un protocolo en grupo.
 :::
 
 :::nota Esta ficha se evalúa
-Es el **trabajo 2**. Se hace en grupos de 3 o 4 y se entrega en Classroom. **Cada integrante entrega desde su cuenta.**
+El protocolo es el **trabajo 2**. Se hace en grupos de 3 o 4 y se entrega en Classroom.
 :::
 
 ## Para empezar
 
-«Mi compu anda lenta, ¿qué hago?» Anoten tres preguntas que le harían a esa persona antes de tocar nada.
+«Mi compu anda lenta, ¿qué hago?»
 
-## Qué tiene que incluir el protocolo
+## Actividad 2 del cuadernillo
 
-1. **Seguridad**: qué hay que hacer antes de empezar para cuidarse y cuidar el equipo.
-2. **Herramientas**: la lista completa y para qué sirve cada una.
-3. **Procedimiento**: los pasos ordenados en tres fases.
-4. **Alertas técnicas**: qué señales indican que hay que frenar y pedir ayuda.
-5. **Frecuencia**: cada cuánto se repite cada tarea (diaria, mensual o anual). Incluyan tareas de hardware y de software.
-
-:::tocar No sabemos cómo separar las fases
-Pueden pensarlas como **antes**, **durante** y **después**. Lo importante es que los pasos estén en orden y que alguien que no estuvo en clase los pueda seguir.
+:::nota Para repasar
+**Mantenimiento preventivo**: tareas programadas para evitar fallas (el **correctivo** se hace cuando el equipo ya falló). Antes de abrir una PC: apagarla, **desenchufarla**, descargar la estática y trabajar en un lugar limpio. Herramientas: destornilladores, pulsera antiestática, pincel, alcohol isopropílico, paño de microfibra, pasta térmica, goma blanca para los contactos de la RAM.
 :::
 
-## Cómo trabajar
+### 3 · Protocolo del laboratorio. Armá una lista de 8 tareas de mantenimiento preventivo (4 de hardware y 4 de software) e indicá su frecuencia.
 
-1. Hagan primero un borrador propio, sin IA.
-2. Si quieren mejorarlo con IA, comparen las dos versiones y decidan qué cambios aceptan. No todo lo que propone es correcto.
-3. Agreguen al final la declaración: qué herramienta usaron, para qué y qué modificaron.
-4. Intercambien el protocolo con otro grupo y corrijan lo que no se entienda.
+| Tarea | Hardware / Software | Frecuencia (diaria, mensual, anual) |
+|---|---|---|
+| 1. | | |
+| 2. | | |
+| 3. | | |
+| 4. | | |
+| 5. | | |
+| 6. | | |
+| 7. | | |
+| 8. | | |
 
-## Cómo se evalúa
+### 4 · Escribí en orden las tres fases de una limpieza interna de PC y una alerta técnica para cada fase.
+
+## Trabajo 2: el protocolo en grupo
+
+Escriban un protocolo de mantenimiento preventivo de una PC de escritorio con cuatro partes: medidas de seguridad, herramientas e insumos, procedimiento en fases y alertas técnicas. Pueden mejorar la redacción con IA, indicando al final cómo la usaron.
 
 | Criterio | Logrado | En proceso | No logrado |
 |---|---|---|---|
-| Seguridad | Desconexión, descarga estática y protección | Falta una medida clave | Sin medidas |
-| Herramientas | Lista completa con su función | Sin funciones | Incompleta |
-| Procedimiento | Pasos ordenados en fases | Sin orden claro | Pasos sueltos o incorrectos |
-| Uso de IA declarado | Explican cómo y para qué | Lo mencionan sin detalle | Se usó y no se declaró |
-
-## Antes de entregar
-
-- El archivo se llama `Grupo_N_Trabajo`, con el número de su grupo.
-- Cada integrante tocó «Entregar» en su propia tarea de Classroom.
+| Seguridad | Incluye desconexión, descarga electrostática y protección personal | Falta una medida clave | Sin medidas de seguridad |
+| Herramientas | Lista completa con la función de cada una | Lista sin funciones | Lista incompleta |
+| Procedimiento | Pasos ordenados y en fases | Pasos sin orden claro | Pasos sueltos o incorrectos |
+| Uso de IA declarado | Explica cómo y para qué se usó | Lo menciona sin detalle | Se usó y no se declaró |

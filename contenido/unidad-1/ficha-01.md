@@ -1,30 +1,28 @@
 :::nota Qué vas a lograr
-Diferenciar técnica, tecnología e innovación con ejemplos tuyos, y conocer las normas con las que vamos a trabajar todo el año.
+Diferenciar técnica, tecnología e innovación, y explicar qué significa estar alfabetizado digitalmente.
 :::
 
 ## Para empezar
 
-¿Qué tecnología usaste hoy desde que te levantaste? Escribí al menos cinco en tu carpeta.
+¿Qué tecnología usaste hoy desde que te levantaste?
 
-## La idea en pocas líneas
+## Actividad 1 del cuadernillo
 
-- **Técnica**: una manera de hacer algo.
-- **Tecnología**: algo creado para resolver un problema o cubrir una necesidad.
-- **Innovación**: una mejora de una tecnología que ya existía.
+:::nota Para repasar
+**Técnica** (saber hacer), **tecnología** (aplicar el conocimiento para resolver problemas) e **innovación** (mejorar lo que ya existe).
 
-## Actividades
+Estar **alfabetizado digitalmente** implica tres saberes: **técnico** (usar dispositivos y programas), **informacional** (buscar, contrastar y verificar) y **ciudadano** (cuidar la privacidad y convivir en la red).
+:::
 
-1. Elegí una necesidad: cocinar, trasladarte, comunicarte o escuchar música. Escribí un ejemplo de técnica, uno de tecnología y uno de innovación para esa misma necesidad.
-2. Justificá cada ejemplo con una oración que empiece con «Lo ubico ahí porque…».
-3. Volvé a tu lista del comienzo. Marcá cuál de esas tecnologías cambió más en los últimos años y explicá qué mejoró.
-4. Intercambiá tus ejemplos con otra persona del curso. ¿Ubicarías alguno en otro lugar? Conversen por qué.
+### 1 · Explicá con tus palabras qué significa hoy estar «alfabetizado digitalmente» (sin copiar definiciones).
 
-## Tus tres saberes digitales
+### 2 · Completá con dos ejemplos de tu vida cotidiana para cada saber.
 
-Estar alfabetizado digitalmente reúne un saber **técnico**, uno **informacional** y uno **ciudadano**. Podés repasarlos en la [explicación](#/unidad/1/explicacion/6).
-
-1. Escribí dos ejemplos de tu vida cotidiana para cada saber.
-2. ¿Cuál es tu fuerte y cuál querés mejorar este año? Justificá.
+| Tipo de saber | Ejemplo 1 | Ejemplo 2 |
+|---|---|---|
+| Técnico | | |
+| Informacional | | |
+| Ciudadano | | |
 
 ## Normas de seguridad digital
 
@@ -40,4 +38,4 @@ Leelas con atención: se firman en clase.
 
 ## Para cerrar
 
-Escribí dos cosas que esperás aprender este año en NTICx.
+Escribí qué esperás aprender este año.

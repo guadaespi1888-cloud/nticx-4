@@ -8,21 +8,30 @@
       "semana": 10,
       "titulo": "Ceros y unos",
       "tipo": "practica",
-      "resumen": "Por qué la computadora usa 0 y 1, y cómo pasar de decimal a binario."
+      "resumen": "De decimal a binario, paso a paso, con verificación.",
+      "recursos": [
+        "Cuadernillo"
+      ]
     },
     {
       "numero": 10,
       "semana": 11,
       "titulo": "¿Cuánto entra?",
       "tipo": "practica",
-      "resumen": "De binario a decimal, y las unidades para medir archivos."
+      "resumen": "De binario a decimal, y cuántas fotos entran en un celular.",
+      "recursos": [
+        "Cuadernillo"
+      ]
     },
     {
       "numero": 11,
       "semana": 12,
       "titulo": "¿Analógica o digital?",
       "tipo": "practica",
-      "resumen": "Señales analógicas y digitales: ejemplos para clasificar y justificar."
+      "resumen": "Señales analógicas y digitales: ejemplos para clasificar y justificar.",
+      "recursos": [
+        "Cuadernillo"
+      ]
     },
     {
       "numero": 12,
@@ -30,7 +39,10 @@
       "titulo": "Digitalizar paso a paso",
       "evaluable": true,
       "tipo": "evaluacion",
-      "resumen": "Las etapas de la digitalización y la práctica integradora de binario y señales."
+      "resumen": "La ruta del sonido, y por qué una foto en alta resolución pesa más.",
+      "recursos": [
+        "Cuadernillo"
+      ]
     }
   ]
 }

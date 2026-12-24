@@ -8,7 +8,10 @@
       "semana": 12,
       "titulo": "Kiosco escolar",
       "tipo": "practica",
-      "resumen": "Celdas, fórmulas y funciones para calcular las ventas de un kiosco."
+      "resumen": "Inventario y ventas en una planilla, con fórmulas y la función SI.",
+      "recursos": [
+        "Computadora con planilla de cálculo"
+      ]
     },
     {
       "numero": 29,
