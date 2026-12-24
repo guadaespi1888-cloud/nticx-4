@@ -6,17 +6,23 @@
     {
       "numero": 25,
       "semana": 9,
-      "titulo": "¿Cómo aprende una máquina?"
+      "titulo": "¿Cómo aprende una máquina?",
+      "tipo": "practica",
+      "resumen": "Datos, patrones, predicción y corrección: cómo aprende una IA."
     },
     {
       "numero": 26,
       "semana": 10,
-      "titulo": "Usar la IA con criterio"
+      "titulo": "Usar la IA con criterio",
+      "tipo": "practica",
+      "resumen": "Sesgos, respuestas falsas y deepfakes: cómo verificar y declarar el uso."
     },
     {
       "numero": 27,
       "semana": 11,
-      "titulo": "Mi dieta digital"
+      "titulo": "Mi dieta digital",
+      "tipo": "practica",
+      "resumen": "Cómo las apps captan tu atención y tu plan personal de pantallas."
     }
   ]
 }

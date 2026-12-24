@@ -1,5 +1,15 @@
 [
   {
+    "version": "2027.2",
+    "fecha": "2026-12-24",
+    "cambios": [
+      "Diseño nuevo: ahora la app es un campus de la materia, con ilustraciones y animaciones.",
+      "Secciones separadas para fichas, lecturas, presentaciones y actividades.",
+      "Presentaciones en pantalla completa para usar con el proyector.",
+      "El buscador también encuentra diapositivas."
+    ]
+  },
+  {
     "version": "2027.1",
     "fecha": "2026-12-24",
     "cambios": [

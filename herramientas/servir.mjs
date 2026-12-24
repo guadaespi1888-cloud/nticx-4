@@ -1,6 +1,6 @@
 // Muestra la app en esta computadora: node herramientas/servir.mjs [carpeta] [puerto]
 import http from 'node:http'; import fs from 'node:fs'; import path from 'node:path';
-const T = { html: 'text/html; charset=utf-8', js: 'text/javascript', css: 'text/css', json: 'application/json', webmanifest: 'application/manifest+json', png: 'image/png', jpg: 'image/jpeg', webp: 'image/webp' };
+const T = { html: 'text/html; charset=utf-8', js: 'text/javascript', css: 'text/css', json: 'application/json', webmanifest: 'application/manifest+json', svg: 'image/svg+xml', woff2: 'font/woff2', png: 'image/png', jpg: 'image/jpeg', webp: 'image/webp' };
 export function servir(carpeta, puerto = 0) {
   return new Promise(ok => {
     const s = http.createServer((q, r) => {

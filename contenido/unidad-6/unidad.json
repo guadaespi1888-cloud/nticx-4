@@ -7,12 +7,16 @@
       "numero": 23,
       "semana": 6,
       "titulo": "Investigación colaborativa",
-      "evaluable": true
+      "evaluable": true,
+      "tipo": "investigacion",
+      "resumen": "Grooming, sexting o ciberbullying: una investigación en grupo en un documento compartido."
     },
     {
       "numero": 24,
       "semana": 7,
-      "titulo": "Convivencia digital"
+      "titulo": "Convivencia digital",
+      "tipo": "practica",
+      "resumen": "Los roles, qué dice la ley, dónde pedir ayuda y los acuerdos del curso."
     }
   ],
   "ayuda": true

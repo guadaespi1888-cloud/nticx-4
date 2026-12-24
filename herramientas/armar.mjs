@@ -108,6 +108,8 @@ const plano = h => h.replace(/<svg[\s\S]*?<\/svg>/g, ' ').replace(/<button[\s\S]
 const curso = json(path.join(contenido, 'curso.json'));
 const novedades = json(path.join(contenido, 'novedades.json'));
 const agenda = conDatos(path.join(contenido, 'agenda.md'));
+const acerca = conDatos(path.join(contenido, 'acerca.md'));
+const avisos = json(path.join(contenido, 'avisos.json'));
 const faltan = [];
 const archivos = new Map(); // ruta publicada → Buffer
 const poner = (u, x) => archivos.set(u, Buffer.isBuffer(x) ? x : Buffer.from(x));
@@ -126,7 +128,10 @@ for (let n = 1; n <= 8; n++) {
     const html = ver(nom) ? formato(leer(path.join(c, nom)), c, `unidad-${n}/${nom}`) : null;
     if (!html) faltan.push(`Ficha ${f.numero}: ${f.titulo}`);
     else buscador.push({ r: `#/ficha/${f.numero}`, t: `Ficha ${f.numero}: ${f.titulo}`, u: n, x: plano(html) });
-    return { ...f, html };
+    if (!['practica', 'investigacion', 'evaluacion'].includes(f.tipo)) errores.push(`Ficha ${f.numero}: el tipo tiene que ser practica, investigacion o evaluacion`);
+    // El objetivo sale del primer recuadro de la ficha: «Qué vas a lograr».
+    const o = html && html.match(/^<aside class="nota"><strong>[^<]*<\/strong><p>(.*?)<\/p>/);
+    return { ...f, objetivo: o ? plano(o[1]) : '', html };
   });
   if (!exp) faltan.push(`Unidad ${n}: explicación`);
   else exp.split(/(?=<h2>)/).forEach((s, k) => {
@@ -134,9 +139,15 @@ for (let n = 1; n <= 8; n++) {
     if (h) buscador.push({ r: `#/unidad/${n}/explicacion/${k}`, t: plano(h[1]), u: n, x: plano(s.slice(h[0].length)) });
   });
   if (!pres) faltan.push(`Unidad ${n}: presentación`);
+  else pres.forEach((s, k) => {
+    const h = s.match(/^<h2>(.*?)<\/h2>/);
+    if (h) buscador.push({ r: `#/presentacion/${n}/${k + 1}`, t: plano(h[1]), u: n, x: plano(s.slice(h[0].length)) });
+  });
   poner(`datos/unidad-${n}.json`, JSON.stringify({ numero: n, titulo: u.titulo, explicacion: exp, presentacion: pres, fichas }));
   unidades.push({ numero: n, titulo: u.titulo, cuatrimestre: u.cuatrimestre, resumen: u.resumen, ayuda: !!u.ayuda,
-    explicacion: !!exp, presentacion: pres ? pres.length : 0, videos: u.videos || [],
+    explicacion: !!exp, temas: exp ? [...exp.matchAll(/<h2>(.*?)<\/h2>/g)].map(m => plano(m[1])) : [],
+    minutos: exp ? Math.max(1, Math.round(plano(exp).split(' ').length / 180)) : 0,
+    presentacion: pres ? pres.length : 0, detalle: u.presentacion || '', videos: u.videos || [],
     fichas: fichas.map(({ html, ...f }) => ({ ...f, lista: !!html })) });
 }
 const glosario = leer(path.join(contenido, 'glosario.md')).split('\n').filter(l => /^- \*\*/.test(l)).map(l => {
@@ -146,7 +157,7 @@ const glosario = leer(path.join(contenido, 'glosario.md')).split('\n').filter(l 
 
 if (errores.length) fallar('Hay cosas para corregir:\n  - ' + errores.join('\n  - '));
 
-poner('datos/curso.json', JSON.stringify({ ...curso, unidades, agenda: formato(agenda.texto, contenido, 'agenda.md'), version: novedades[0].version }));
+poner('datos/curso.json', JSON.stringify({ ...curso, unidades, agenda: formato(agenda.texto, contenido, 'agenda.md'), acerca: formato(acerca.texto, contenido, 'acerca.md'), avisos, cambios: novedades[0], version: novedades[0].version }));
 poner('datos/buscador.json', JSON.stringify({ glosario, textos: buscador }));
 (function copiar(c, pre) {
   for (const f of fs.readdirSync(c, { withFileTypes: true })) {

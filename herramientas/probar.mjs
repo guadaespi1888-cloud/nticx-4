@@ -23,7 +23,7 @@ const conCorte = async (carpeta, puerto) => {
   const s = await servir(carpeta, puerto); const [f] = s.listeners('request'); s.removeAllListeners('request'); s.pedidos = []; s.quedan = Infinity;
   s.on('request', (q, r) => { if (q.url.includes('?v=')) { if (s.quedan-- <= 0) return q.socket.destroy(); s.pedidos.push(q.url); } f(q, r); }); return s;
 };
-const rutas = ['#/', '#/buscar', '#/agenda', '#/ayuda', '#/ajustes', '#/instalar/android', '#/instalar/ios', ...curso.unidades.flatMap(u => [`#/unidad/${u.numero}`, ...(u.explicacion ? [`#/unidad/${u.numero}/explicacion`] : []), ...(u.presentacion ? [`#/presentacion/${u.numero}`] : []), ...u.fichas.filter(f => f.lista).map(f => `#/ficha/${f.numero}`)])];
+const rutas = ['#/', '#/fichas', '#/lecturas', '#/presentaciones', '#/actividades', '#/acerca', '#/buscar', '#/agenda', '#/ayuda', '#/ajustes', '#/instalar/android', '#/instalar/ios', ...curso.unidades.flatMap(u => [`#/unidad/${u.numero}`, ...(u.explicacion ? [`#/unidad/${u.numero}/explicacion`] : []), ...(u.presentacion ? [`#/presentacion/${u.numero}`] : []), ...u.fichas.filter(f => f.lista).map(f => `#/ficha/${f.numero}`), ...u.fichas.filter(f => f.lista).map(f => `#/actividad/${f.numero}`)])];
 const recorrer = async p => { const f = []; for (const r of rutas) { await ir(p, r); const t = await p.textContent('main'); if (/todavía no está en tu celular|No pudimos|No encontramos esa/.test(t) || !(await p.$('main h1'))) f.push(r); } return f; };
 
 async function sinConexion() {
@@ -35,6 +35,8 @@ async function sinConexion() {
   await c.close(); await cerrar(s); // Se cierra la app y se apaga el servidor: no hay conexión posible
   ({ c, p } = await abrirCon(perfil, U)); await p.waitForSelector('h1');
   let f = await recorrer(p); ok(!f.length, `Sin conexión y después de cerrarla, abren las ${rutas.length} pantallas ${f}`);
+  await ir(p, '#/'); await p.waitForTimeout(400);
+  ok(await p.evaluate(async () => { await document.fonts.ready; return document.fonts.check('16px Oxanium') && document.fonts.check('16px Lexend') && [...document.images].length > 7 && [...document.images].every(i => i.complete && i.naturalWidth > 0); }), 'Las ilustraciones y las letras cargan sin conexión');
   await ir(p, '#/buscar'); await p.fill('#q', 'memoria ram'); ok((await p.$$('#res .fila')).length > 0, 'El buscador funciona sin conexión'); 
   await p.fill('#q', 'periferico'); ok((await p.textContent('#res')).includes('Periférico'), 'El buscador encuentra aunque falten tildes');
   await c.close(); ({ c, p } = await abrirCon(perfil, U)); await ir(p, '#/descarga'); ok(!!(await p.$('.listo')), 'Al reabrirla otra vez sigue lista'); ok(!p.errores.length, 'Sin errores ' + p.errores);
@@ -64,6 +66,21 @@ async function corteYActualizacion() {
   ok(viejos === 0, 'Lo viejo se borra solo cuando lo nuevo está completo');
   await c.close(); await cerrar(s); ({ c, p } = await abrirCon(perfil, U)); await ir(p, '#/unidad/1/explicacion'); ok((await p.textContent('main')).includes('versión dos'), 'La versión nueva funciona sin conexión'); await c.close();
 }
+async function computadora() {
+  const s = await servir(v1), b = await chromium.launch(), c = await b.newContext({ viewport: { width: 1366, height: 768 } }), p = await c.newPage(), err = []; p.on('pageerror', e => err.push(e.message));
+  const U = `http://localhost:${s.address().port}/app/`; await p.goto(U + '#/fichas'); await p.waitForSelector('.tarjeta');
+  await p.click('[data-filtro=lista]'); const listas = curso.unidades.flatMap(u => u.fichas).filter(f => f.lista).length; ok(await p.locator('.tarjeta:visible').count() === listas, `El filtro muestra las ${listas} fichas disponibles`);
+  await ir(p, '#/presentaciones'); await p.locator('[data-proyectar]').first().click(); await p.waitForSelector('.viva'); await p.waitForTimeout(400);
+  ok(await p.evaluate(() => !!document.fullscreenElement), '«Proyectar» abre en pantalla completa');
+  const n = () => p.evaluate(() => parseInt(document.querySelector('.cuenta').textContent, 10)); const a = [await n()];
+  for (const k of ['ArrowRight', 'Space', 'PageDown', 'ArrowLeft', 'End', 'Home']) { await p.keyboard.press(k); await p.waitForTimeout(900); a.push(await n()); }
+  const tot = curso.unidades[0].presentacion; ok(a.join() === [1, 2, 3, 4, 3, tot, 1].join(), 'El teclado pasa las diapositivas: ' + a);
+  await p.keyboard.press('ArrowRight'); await p.keyboard.press('ArrowRight'); await p.waitForTimeout(900); await p.keyboard.press('ArrowDown'); ok(await p.locator('.viva details[open]').count() === 1, 'La flecha abajo muestra una respuesta');
+  await p.evaluate(() => document.exitFullscreen()); await p.waitForTimeout(300); await p.keyboard.press('Escape'); await p.waitForTimeout(300); ok(await p.evaluate(() => location.hash) === '#/presentaciones', 'Escape vuelve a las presentaciones');
+  await ir(p, '#/unidad/1/explicacion'); const t = () => p.evaluate(() => getComputedStyle(document.documentElement).fontSize); const t1 = await t(); await p.click('[data-letra-mas="1"]'); ok(parseFloat(await t()) > parseFloat(t1), 'A+ agranda la letra');
+  const anchas = []; for (const w of [1024, 1366, 1920]) { await p.setViewportSize({ width: w, height: 768 }); for (const r of rutas) { await p.evaluate(x => { location.hash = x; }, r); await p.waitForTimeout(40); if (await p.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1)) anchas.push(w + r); } } ok(!anchas.length, 'En computadora nada se sale de la pantalla ' + anchas);
+  ok(!err.length, 'Computadora: sin errores ' + err); await b.close(); await cerrar(s);
+}
 async function otrosNavegadores() {
   const s = await servir(v1), U = `http://localhost:${s.address().port}/app/`, b = await chromium.launch();
   const ver = async (ua, h) => { const c = await b.newContext({ ...vp, userAgent: ua }); const p = await c.newPage(); await p.goto(U + h); await p.waitForSelector('h1'); await p.waitForTimeout(400); const t = await p.textContent('main'); await c.close(); return t; };
@@ -76,6 +93,6 @@ async function otrosNavegadores() {
   for (const r of rutas) { await ir(p, r); if (await p.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1)) anchas.push(r); } ok(!anchas.length, 'Pantalla de 320 px con letra muy grande: nada se corta ' + anchas);
   await b.close(); await cerrar(s);
 }
-const R = await Promise.allSettled([sinConexion(), corteYActualizacion(), otrosNavegadores()]);
+const R = await Promise.allSettled([sinConexion(), corteYActualizacion(), computadora(), otrosNavegadores()]);
 R.forEach(r => { if (r.status === 'rejected') { mal++; console.log('✗ ' + r.reason.stack); } });
 fs.rmSync(T, { recursive: true, force: true }); console.log(mal ? `\n${mal} pruebas fallaron` : '\nTodo bien'); process.exit(mal ? 1 : 0);

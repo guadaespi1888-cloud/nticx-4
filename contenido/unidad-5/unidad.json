@@ -6,28 +6,38 @@
     {
       "numero": 18,
       "semana": 1,
-      "titulo": "Los intrusos"
+      "titulo": "Los intrusos",
+      "tipo": "practica",
+      "resumen": "Qué protege la ciberseguridad y cómo entra el malware a un equipo."
     },
     {
       "numero": 19,
       "semana": 2,
-      "titulo": "Mi equipo protegido"
+      "titulo": "Mi equipo protegido",
+      "tipo": "practica",
+      "resumen": "Actualizaciones, permisos de las apps y tu plan de copias de seguridad."
     },
     {
       "numero": 20,
       "semana": 3,
-      "titulo": "¿Premio o trampa?"
+      "titulo": "¿Premio o trampa?",
+      "tipo": "practica",
+      "resumen": "Cómo reconocer una estafa: phishing, códigos de verificación, QR y perfiles falsos."
     },
     {
       "numero": 21,
       "semana": 4,
-      "titulo": "Mis cuentas seguras"
+      "titulo": "Mis cuentas seguras",
+      "tipo": "practica",
+      "resumen": "Contraseñas seguras, verificación en dos pasos y navegación segura."
     },
     {
       "numero": 22,
       "semana": 5,
       "titulo": "Equipo de respuesta",
-      "evaluable": true
+      "evaluable": true,
+      "tipo": "evaluacion",
+      "resumen": "Un simulacro en grupo para responder a un incidente de seguridad."
     }
   ],
   "ayuda": true

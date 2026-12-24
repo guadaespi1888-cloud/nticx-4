@@ -6,28 +6,38 @@
     {
       "numero": 13,
       "semana": 14,
-      "titulo": "¿Qué es una red?"
+      "titulo": "¿Qué es una red?",
+      "tipo": "practica",
+      "resumen": "Tipos de redes y los dispositivos que las hacen funcionar."
     },
     {
       "numero": 14,
       "semana": 15,
-      "titulo": "Topologías"
+      "titulo": "Topologías",
+      "tipo": "practica",
+      "resumen": "Estrella, bus, anillo y malla: ventajas, desventajas y cuál elegir."
     },
     {
       "numero": 15,
       "semana": 16,
-      "titulo": "Trabajar en la nube"
+      "titulo": "Trabajar en la nube",
+      "tipo": "practica",
+      "resumen": "Google Drive: carpetas, permisos, comentarios e historial de versiones."
     },
     {
       "numero": 16,
       "semana": 17,
       "titulo": "TP integrador",
-      "evaluable": true
+      "evaluable": true,
+      "tipo": "evaluacion",
+      "resumen": "«Del bit a la red»: el recorrido de una foto de un celular a otro."
     },
     {
       "numero": 17,
       "semana": 18,
-      "titulo": "Autoevaluación"
+      "titulo": "Autoevaluación",
+      "tipo": "practica",
+      "resumen": "Autoevaluación del 1.er cuatrimestre."
     }
   ]
 }

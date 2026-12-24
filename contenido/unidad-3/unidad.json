@@ -6,23 +6,31 @@
     {
       "numero": 9,
       "semana": 10,
-      "titulo": "Ceros y unos"
+      "titulo": "Ceros y unos",
+      "tipo": "practica",
+      "resumen": "Por qué la computadora usa 0 y 1, y cómo pasar de decimal a binario."
     },
     {
       "numero": 10,
       "semana": 11,
-      "titulo": "¿Cuánto entra?"
+      "titulo": "¿Cuánto entra?",
+      "tipo": "practica",
+      "resumen": "De binario a decimal, y las unidades para medir archivos."
     },
     {
       "numero": 11,
       "semana": 12,
-      "titulo": "¿Analógica o digital?"
+      "titulo": "¿Analógica o digital?",
+      "tipo": "practica",
+      "resumen": "Señales analógicas y digitales: ejemplos para clasificar y justificar."
     },
     {
       "numero": 12,
       "semana": 13,
       "titulo": "Digitalizar paso a paso",
-      "evaluable": true
+      "evaluable": true,
+      "tipo": "evaluacion",
+      "resumen": "Las etapas de la digitalización y la práctica integradora de binario y señales."
     }
   ]
 }

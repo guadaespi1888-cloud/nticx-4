@@ -6,17 +6,37 @@
     {
       "numero": 1,
       "semana": 1,
-      "titulo": "¿Técnica, tecnología o innovación?"
+      "titulo": "¿Técnica, tecnología o innovación?",
+      "tipo": "practica",
+      "resumen": "Las diferencias entre técnica, tecnología e innovación, tus saberes digitales y las normas de seguridad del curso.",
+      "recursos": [
+        "Carpeta"
+      ]
     },
     {
       "numero": 2,
       "semana": 2,
-      "titulo": "Del dato a la información"
+      "titulo": "Del dato a la información",
+      "tipo": "practica",
+      "resumen": "Qué cambia cuando un dato suma contexto, y cómo elegir una fuente confiable.",
+      "recursos": [
+        "Carpeta",
+        "Celular",
+        "Dos artículos, en internet o en papel"
+      ]
     },
     {
       "numero": 3,
       "semana": 3,
-      "titulo": "Mi vida conectada"
+      "titulo": "Mi vida conectada",
+      "tipo": "practica",
+      "resumen": "El hardware, el software y el infoware de tus dispositivos, y la encuesta «Mi vida conectada».",
+      "recursos": [
+        "Carpeta",
+        "Celular",
+        "Internet, solo para la encuesta"
+      ]
     }
-  ]
+  ],
+  "presentacion": "Del fuego al encendedor, qué es la X, y cómo un dato se convierte en información."
 }

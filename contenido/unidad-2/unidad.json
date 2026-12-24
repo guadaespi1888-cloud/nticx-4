@@ -6,29 +6,61 @@
     {
       "numero": 4,
       "semana": 4,
-      "titulo": "Entrada, proceso y salida"
+      "titulo": "Entrada, proceso y salida",
+      "tipo": "practica",
+      "resumen": "El recorrido de un dato, desde que tocás una tecla hasta que aparece la letra.",
+      "recursos": [
+        "Carpeta"
+      ]
     },
     {
       "numero": 5,
       "semana": 5,
-      "titulo": "Auditoría de un equipo"
+      "titulo": "Auditoría de un equipo",
+      "tipo": "investigacion",
+      "resumen": "Una auditoría en grupo de un equipo del laboratorio y la capacidad de tu celular.",
+      "recursos": [
+        "Equipo del laboratorio, desenchufado",
+        "Carpeta",
+        "Celular"
+      ]
     },
     {
       "numero": 6,
       "semana": 6,
       "titulo": "Cuatro equipos, cuatro usos",
-      "evaluable": true
+      "evaluable": true,
+      "tipo": "evaluacion",
+      "resumen": "Un cuadro para comparar netbook, notebook, PC de escritorio y All-in-One.",
+      "recursos": [
+        "Cuadernillo",
+        "Guía «Tipos de computadoras y sus partes», en Classroom"
+      ]
     },
     {
       "numero": 7,
       "semana": 7,
-      "titulo": "El sistema operativo y los intrusos"
+      "titulo": "El sistema operativo y los intrusos",
+      "tipo": "investigacion",
+      "resumen": "Qué hace un sistema operativo, software propietario y libre, y primer contacto con el malware.",
+      "recursos": [
+        "Celular",
+        "Una computadora",
+        "Carpeta"
+      ]
     },
     {
       "numero": 8,
       "semana": 8,
       "titulo": "Protocolo de mantenimiento",
-      "evaluable": true
+      "evaluable": true,
+      "tipo": "evaluacion",
+      "resumen": "Un protocolo escrito en grupo para mantener una PC sin riesgos.",
+      "recursos": [
+        "Grupo de 3 o 4",
+        "Documento compartido en Drive"
+      ]
     }
-  ]
+  ],
+  "presentacion": "El camino de un dato, la CPU, las memorias, los cuatro equipos y el mantenimiento."
 }

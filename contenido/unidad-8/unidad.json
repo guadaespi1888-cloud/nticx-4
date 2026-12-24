@@ -6,29 +6,39 @@
     {
       "numero": 28,
       "semana": 12,
-      "titulo": "Kiosco escolar"
+      "titulo": "Kiosco escolar",
+      "tipo": "practica",
+      "resumen": "Celdas, fórmulas y funciones para calcular las ventas de un kiosco."
     },
     {
       "numero": 29,
       "semana": 13,
       "titulo": "Calificaciones y gastos del mes",
-      "evaluable": true
+      "evaluable": true,
+      "tipo": "evaluacion",
+      "resumen": "La función SI, el formato condicional y los gráficos."
     },
     {
       "numero": 30,
       "semana": 14,
-      "titulo": "Preguntamos al curso"
+      "titulo": "Preguntamos al curso",
+      "tipo": "investigacion",
+      "resumen": "Una encuesta anónima para el proyecto «Radiografía digital del curso»."
     },
     {
       "numero": 31,
       "semana": 15,
       "titulo": "Los datos hablan",
-      "evaluable": true
+      "evaluable": true,
+      "tipo": "evaluacion",
+      "resumen": "El análisis de la encuesta, con gráficos y conclusiones."
     },
     {
       "numero": 32,
       "semana": 16,
-      "titulo": "Autoevaluación"
+      "titulo": "Autoevaluación",
+      "tipo": "practica",
+      "resumen": "Autoevaluación y cierre del año."
     }
   ]
 }

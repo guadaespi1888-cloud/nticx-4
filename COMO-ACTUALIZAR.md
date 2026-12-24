@@ -21,9 +21,18 @@ A tus alumnos les aparece el mismo aviso cuando tienen internet, con lo que camb
 | Explicación de la unidad 3 | `contenido/unidad-3/explicacion.md` |
 | Presentación de la unidad 3 | `contenido/unidad-3/presentacion.md` |
 | Ficha 9 | `contenido/unidad-3/ficha-09.md` |
+| Avisos de la pantalla de inicio | `contenido/avisos.json` |
+| Acerca de la materia | `contenido/acerca.md` |
+| Descripción, tipo y recursos de cada ficha | `contenido/unidad-N/unidad.json` |
 | El aviso de «qué cambió» | `contenido/novedades.json` |
 
 Si un archivo no existe, la app muestra «Próximamente». Cuando lo agregás, aparece solo.
+
+## Para dar la clase con el proyector
+
+En **Presentaciones**, tocá **Proyectar**. Con el teclado: flechas o espacio para pasar, flecha abajo para mostrar la próxima respuesta, `F` para pantalla completa, `C` para cambiar entre colores claros y oscuros, `Esc` para salir. Los controles remotos de presentaciones que mandan avanzar y retroceder de página también tendrían que andar.
+
+Si el aula tiene mucha luz, probá los colores claros.
 
 ## Cuando salga el calendario oficial
 

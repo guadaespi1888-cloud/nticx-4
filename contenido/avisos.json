@@ -1,0 +1,14 @@
+[
+  {
+    "titulo": "Ya están las unidades 1 y 2",
+    "texto": "Tenés la lectura, la presentación y las fichas 1 a 8. Las otras unidades se suman durante el año.",
+    "enlace": "#/fichas",
+    "boton": "Ver las fichas"
+  },
+  {
+    "titulo": "Las fechas son orientativas",
+    "texto": "La fecha exacta de cada entrega está en Google Classroom.",
+    "enlace": "#/agenda",
+    "boton": "Ver la agenda"
+  }
+]
