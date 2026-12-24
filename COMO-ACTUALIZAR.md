@@ -59,3 +59,8 @@ El repositorio es público: cualquiera puede ver todo lo que hay, no solo la app
 5. Commit y push a `main`. GitHub Pages publica la carpeta `docs/`.
 
 No editar `docs/` a mano: se genera sola. Para ver la app en la computadora: `node herramientas/servir.mjs`.
+
+## Si alguien sigue viendo una versión vieja
+
+Pasale este enlace. Trae lo último, no borra el avance y después abre el campus:
+https://guadaespi1888-cloud.github.io/nticx-4/actualizar.html

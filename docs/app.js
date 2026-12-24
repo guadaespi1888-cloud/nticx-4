@@ -610,7 +610,13 @@ function avanzar() {
   b.setAttribute('aria-valuenow', p); b.firstChild.style.width = p + '%';
   $('.cifras').textContent = p + ' % · ' + peso(Descarga.hecho) + ' de ' + peso(Descarga.total);
 }
-function bajar() {
+function avisarNuevo() {
+  decir('Hay material nuevo.', '#/descarga', 'Ver qué cambió');
+  var b = document.createElement('button'); b.type = 'button'; b.className = 'ya'; b.setAttribute('data-bajar', 'aca');
+  b.textContent = 'Actualizar · ' + peso(Descarga.estado.faltante); $('p', aviso).insertBefore(b, $('p', aviso).lastChild);
+}
+// desde: pantalla a la que se vuelve cuando la actualización se pidió desde el aviso.
+function bajar(desde) {
   var era = Descarga.estado.activo && Descarga.estado.activo.huella;
   var fin = Descarga.empezar(avanzar);
   if (location.hash === '#/descarga') descarga(); else location.hash = '#/descarga';
@@ -618,7 +624,7 @@ function bajar() {
     var a = Descarga.estado.activo;
     decir('');
     // Tras una actualización se recarga para usar la versión nueva completa.
-    if (era && a && a.huella !== era) { location.hash = '#/descarga'; location.reload(); return; }
+    if (era && a && a.huella !== era) { history.replaceState(null, '', desde || '#/descarga'); location.reload(); return; }
     cacheDatos = {};
     if (location.hash === '#/descarga') { descarga(); foco(); } else if (!Descarga.error) decir('Listo para usar sin internet.', '#/descarga', 'Ver');
     else decir('Se cortó la descarga.', '#/descarga', 'Seguir');
@@ -640,7 +646,7 @@ function noEsta() { poner({ html: '<h1>No encontramos esa página</h1><a class="
 
 function decir(t, href, boton) {
   aviso.innerHTML = t ? '<p>' + esc(t) + (href ? ' <a href="' + href + '">' + boton + '</a>' : '') + '<button type="button" aria-label="Cerrar aviso">×</button></p>' : '';
-  if (t) $('button', aviso).onclick = function () { aviso.innerHTML = ''; };
+  if (t) $('p > button:last-child', aviso).onclick = function () { aviso.innerHTML = ''; };
 }
 
 // ---------- Navegación ----------
@@ -656,7 +662,7 @@ document.addEventListener('click', function (e) {
   if (t.hasAttribute('data-letra-mas')) cambiarLetra(+t.getAttribute('data-letra-mas'));
   if (t.hasAttribute('data-cambiar-tema')) cambiarTema();
   if (t.hasAttribute('data-filtro')) filtrar(t);
-  if (t.hasAttribute('data-bajar')) bajar();
+  if (t.hasAttribute('data-bajar')) bajar(t.getAttribute('data-bajar') === 'aca' ? location.hash || '#/' : '');
   if (t.hasAttribute('data-revisar')) { t.disabled = true; Descarga.revisar().then(descarga); }
   if (t.hasAttribute('data-demo')) {
     var c = t.parentNode, on = c.classList.toggle('activo');
@@ -669,6 +675,8 @@ function foco() { var h = $('h1', principal); if (h) { h.tabIndex = -1; h.focus(
 if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
 
 function mostrar() {
+  if (recargar && !/^#\/presentacion\//.test(location.hash) && navigator.onLine !== false) { recargar = false; location.reload(); return; }
+  controlarSiHaceFalta();
   var ruta = location.hash || '#/', p = ruta.slice(2).split('/'), n = parseInt(p[1], 10);
   var atras = clicEnlace ? volviendo : true;
   if (p[0] !== 'presentacion') pantallaCompleta(false);
@@ -698,11 +706,20 @@ menu.innerHTML = '<div class="tope"><a class="marca" href="#/">' + LOGO + '<span
 pie.innerHTML = enlaces([['#/', 'inicio', 'Inicio'], ['#/fichas', 'fichas', 'Fichas'], ['#/lecturas', 'lecturas', 'Lecturas'], ['#/actividades', 'actividades', 'Actividades']]) +
   '<button type="button" data-menu aria-expanded="false">' + ico('menu') + '<span>Menú</span></button>';
 $('#velo').setAttribute('data-menu', '');
+// Si la app quedó abierta, vuelve a preguntar al cambiar de pantalla o al volver a ella (como mucho, cada un minuto).
+var ultimoControl = 0, recargar = false;
+function controlarSiHaceFalta() {
+  if (Descarga.bajando || document.hidden || Date.now() - ultimoControl < 60000) return;
+  controlar();
+}
+document.addEventListener('visibilitychange', controlarSiHaceFalta);
 function controlar() {
+  ultimoControl = Date.now();
   return Descarga.revisar().then(function () {
+    if (!Descarga.estado.activo && Descarga.estado.nueva && Descarga.estado.nueva.version !== curso.version) recargar = true;
     var E = Descarga.estado;
     if (location.hash === '#/descarga' && !Descarga.bajando && !Descarga.error) descarga();
-    else if (E.activo && E.nueva && !E.incompleta && !Descarga.bajando) decir('Hay material nuevo (' + peso(E.faltante) + ').', '#/descarga', 'Ver qué cambió');
+    else if (E.activo && E.nueva && !E.incompleta && !Descarga.bajando) avisarNuevo();
   });
 }
 (async function () {

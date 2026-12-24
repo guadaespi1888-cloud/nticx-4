@@ -83,6 +83,20 @@ async function computadora() {
   const anchas = []; for (const w of [1024, 1366, 1920]) { await p.setViewportSize({ width: w, height: 768 }); for (const r of rutas) { await p.evaluate(x => { location.hash = x; }, r); await p.waitForTimeout(40); if (await p.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1)) anchas.push(w + r); } } ok(!anchas.length, 'En computadora nada se sale de la pantalla ' + anchas);
   ok(!err.length, 'Computadora: sin errores ' + err); await b.close(); await cerrar(s);
 }
+// Las formas en que alguien puede quedar viendo una versión vieja.
+async function versionVieja() {
+  const s = await servir(v1), U = `http://localhost:${s.address().port}/app/`, tiene = p => p.evaluate(async () => { location.hash = '#/unidad/1/explicacion'; await new Promise(r => setTimeout(r, 500)); return document.body.textContent.includes('Agregado de prueba'); });
+  const abrir = async (n, bajarTodo) => { s.carpeta = v1; const r = await abrirCon(path.join(T, 'viejo' + n), U + '#/fichas'); await r.p.waitForSelector('.tarjeta'); await r.p.evaluate(() => navigator.serviceWorker.ready); if (bajarTodo) { await ir(r.p, '#/descarga'); await r.p.click('[data-bajar]'); await r.p.waitForSelector('.listo'); await ir(r.p, '#/ficha/1'); } return r; };
+  const volver = p => p.evaluate(() => { const a = Date.now; Date.now = () => a() + 61000; document.dispatchEvent(new Event('visibilitychange')); });
+  let { c, p } = await abrir(1, false); s.carpeta = v2; await volver(p); await p.waitForTimeout(500); await Promise.all([p.waitForEvent('load'), p.evaluate(() => { setTimeout(() => { location.hash = '#/ficha/1'; }, 20); })]); await p.waitForSelector('main h1'); ok(await tiene(p), 'Pestaña abierta y sin descargar: se pone al día sola'); await c.close();
+  ({ c, p } = await abrir(2, true)); s.carpeta = v2; await volver(p); await p.waitForSelector('#aviso .ya'); await p.evaluate(() => scrollTo(0, 900)); await p.waitForTimeout(150);
+  ok(await p.evaluate(() => { const r = document.querySelector('#aviso p').getBoundingClientRect(); return r.top >= 0 && r.bottom < innerHeight; }), 'El aviso aparece con la app abierta y sigue a la vista al bajar');
+  await Promise.all([p.waitForEvent('load'), p.click('#aviso .ya')]); await p.waitForSelector('main h1'); ok(await p.evaluate(() => location.hash) === '#/ficha/1', 'Al actualizar desde el aviso, vuelve a la misma ficha'); ok(await tiene(p), 'Y muestra la versión nueva'); await c.close();
+  for (const con of [true, false]) { ({ c, p } = await abrir(con ? 3 : 4, con)); await p.evaluate(() => localStorage.setItem('ntic:diapo:2', '6')); s.carpeta = v2; await p.goto(U + 'actualizar.html#/ficha/1'); await p.waitForURL(U + '#/ficha/1'); await p.waitForSelector('main h1');
+    const bien = await tiene(p) && await p.evaluate(() => localStorage.getItem('ntic:diapo:2')) === '6'; let sinRed = true; if (con) { await c.setOffline(true); await p.close(); p = await c.newPage(); await p.goto(U); await p.waitForSelector('main h1'); sinRed = await tiene(p); }
+    ok(bien && sinRed, `La página de actualizar funciona ${con ? 'con' : 'sin'} material descargado y no borra el avance`); await c.close(); }
+  await cerrar(s);
+}
 async function otrosNavegadores() {
   const s = await servir(v1), U = `http://localhost:${s.address().port}/app/`, b = await chromium.launch();
   const ver = async (ua, h) => { const c = await b.newContext({ ...vp, userAgent: ua }); const p = await c.newPage(); await p.goto(U + h); await p.waitForSelector('h1'); await p.waitForTimeout(400); const t = await p.textContent('main'); await c.close(); return t; };
@@ -95,6 +109,6 @@ async function otrosNavegadores() {
   for (const r of rutas) { await ir(p, r); if (await p.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1)) anchas.push(r); } ok(!anchas.length, 'Pantalla de 320 px con letra muy grande: nada se corta ' + anchas);
   await b.close(); await cerrar(s);
 }
-const R = await Promise.allSettled([sinConexion(), corteYActualizacion(), computadora(), otrosNavegadores()]);
+const R = await Promise.allSettled([sinConexion(), corteYActualizacion(), computadora(), versionVieja(), otrosNavegadores()]);
 R.forEach(r => { if (r.status === 'rejected') { mal++; console.log('✗ ' + r.reason.stack); } });
 fs.rmSync(T, { recursive: true, force: true }); console.log(mal ? `\n${mal} pruebas fallaron` : '\nTodo bien'); process.exit(mal ? 1 : 0);

@@ -53,7 +53,8 @@ async function responder(pedido, ruta) {
   const listo = await guardado(activo, ruta);
   if (listo) return listo;
   try {
-    return await fetch(pedido);
+    // Siempre pregunta si hay algo más nuevo, para no mostrar una copia vieja del navegador.
+    return await fetch(pedido.url, { cache: 'no-cache' });
   } catch (err) {
     const base = await guardado(await leer('base'), ruta);
     if (base) return base;
