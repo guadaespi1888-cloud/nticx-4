@@ -1,41 +1,34 @@
-:::nota Qué vas a lograr
-Diferenciar técnica, tecnología e innovación, y explicar qué significa estar alfabetizado digitalmente.
+:::nota Para saber
+**Técnica**: conjunto de procedimientos y habilidades para hacer una tarea. *Ej.: hacer fuego frotando maderas.*
+
+**Tecnología**: aplicación del conocimiento científico y de la técnica para resolver problemas y satisfacer necesidades. *Ej.: un encendedor, una estufa.*
+
+**Innovación**: mejora que transforma o crea nuevas versiones de una tecnología que ya existe. *Ej.: de la calculadora al smartphone.*
+
+*La tecnología no es solo un objeto: es una forma de pensar, diseñar y resolver problemas.*
 :::
 
-## Para empezar
+### 1 · Clasificá cada ejemplo con T (técnica), TE (tecnología) o I (innovación) y explicá por qué.
 
-¿Qué tecnología usaste hoy desde que te levantaste?
-
-## Actividad 1 del cuadernillo
-
-:::nota Para repasar
-**Técnica** (saber hacer), **tecnología** (aplicar el conocimiento para resolver problemas) e **innovación** (mejorar lo que ya existe).
-
-Estar **alfabetizado digitalmente** implica tres saberes: **técnico** (usar dispositivos y programas), **informacional** (buscar, contrastar y verificar) y **ciudadano** (cuidar la privacidad y convivir en la red).
-:::
-
-### 1 · Explicá con tus palabras qué significa hoy estar «alfabetizado digitalmente» (sin copiar definiciones).
-
-### 2 · Completá con dos ejemplos de tu vida cotidiana para cada saber.
-
-| Tipo de saber | Ejemplo 1 | Ejemplo 2 |
+| Ejemplo | T / TE / I | ¿Por qué? |
 |---|---|---|
-| Técnico | | |
-| Informacional | | |
-| Ciudadano | | |
+| Tejer una bufanda a mano |  |  |
+| Una máquina de coser eléctrica |  |  |
+| Pasar del celular con teclas al celular táctil |  |  |
+| Cocinar a la leña |  |  |
+| Un horno microondas |  |  |
+| Pasar del mapa de papel al GPS del celular |  |  |
 
-## Normas de seguridad digital
+### 2 · Nombrá cinco tecnologías que usaste hoy desde que te levantaste.
 
-Leelas con atención: se firman en clase.
+### 3 · ¿Qué esperás aprender este año en NTICx?
 
-- Nunca compartas contraseñas ni códigos de verificación, ni siquiera con amigos.
-- Cerrá la sesión de Classroom y Drive en las computadoras de la escuela.
-- No conectes pendrives desconocidos ni descargues programas fuera de sitios o tiendas oficiales.
-- Antes de abrir un enlace o un adjunto, fijate quién lo manda y si lo esperabas.
-- No publiques datos personales tuyos ni de otros. Pedí permiso antes de subir la foto de otra persona.
-- En los documentos compartidos, escribí desde tu cuenta y no borres el trabajo de otros.
-- Si usás IA, contá cómo y para qué.
+## Normas de seguridad digital del curso
 
-## Para cerrar
-
-Escribí qué esperás aprender este año.
+- Nunca comparto contraseñas ni códigos de verificación, ni siquiera con amigos.
+- Cierro la sesión en las computadoras de la escuela al terminar la clase.
+- No conecto pendrives desconocidos ni descargo programas fuera de sitios o tiendas oficiales.
+- Antes de abrir un enlace o un adjunto, reviso quién lo manda y si lo esperaba.
+- No publico datos personales propios ni de compañeros; pido permiso antes de subir la foto de otra persona.
+- En los documentos compartidos escribo con mi cuenta y no borro el trabajo de otros.
+- Si uso inteligencia artificial, lo declaro: cómo y para qué.

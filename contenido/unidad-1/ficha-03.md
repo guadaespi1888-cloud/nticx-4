@@ -1,26 +1,30 @@
-:::nota Qué vas a lograr
-Reconocer el hardware, el software y el infoware en elementos que usás todos los días.
+:::nota Para saber
+**Hardware**: la parte física, lo que se puede tocar (CPU, monitor, teclado, disco). **Software**: la parte lógica, los programas e instrucciones (sistemas operativos, aplicaciones). **Infoware**: la información misma, el contenido que le da sentido al hardware y al software (fotos, videos, documentos, bases de datos).
 :::
 
-## Para empezar
+### 1 · Clasificá cada elemento en la columna que corresponde.
 
-¿Se puede tocar un video?
+Teclado · WhatsApp · una foto de tu cumpleaños · Windows · placa madre · una canción MP3 · Excel · monitor · un PDF del libro · Android · pendrive · la lista de alumnos del curso
 
-## Actividad 1 del cuadernillo
+| Hardware | Software | Infoware |
+|---|---|---|
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
 
-:::nota Para repasar
-**Hardware** (lo físico), **software** (los programas) e **infoware** (la información).
-:::
+### 2 · Encuesta «Mi vida conectada». Respondé desde el celular el formulario que comparte la docente. Después, completá con los resultados del curso.
 
-### 3 · Marcá H (hardware), S (software) o IW (infoware).
-
-| Elemento | H / S / IW |
+| Pregunta | Resultado del curso |
 |---|---|
-| Placa madre | |
-| WhatsApp | |
-| Una foto de tu cumpleaños | |
-| Memoria RAM | |
+| Dispositivo que más usamos |  |
+| Horas por día con el celular (promedio) |  |
+| App que más usamos |  |
+| ¿Para qué usamos más internet? |  |
+| ¿Cuántos tienen computadora en casa? |  |
 
-## En clase: encuesta «Mi vida conectada»
+### 3 · Mirando los resultados: ¿qué te sorprendió? ¿En qué te parecés al curso y en qué no?
 
-La respondés desde el celular. El enlace está en Classroom y **necesita internet**.
+## Para cerrar
+
+Explicá con tus palabras la diferencia entre software e infoware.

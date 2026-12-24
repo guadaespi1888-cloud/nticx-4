@@ -6,16 +6,25 @@
     {
       "numero": 18,
       "semana": 1,
-      "titulo": "Los intrusos",
+      "titulo": "Los intrusos: malware",
       "tipo": "practica",
-      "resumen": "Qué protege la ciberseguridad y cómo entra el malware a un equipo."
+      "resumen": "Qué se rompió en cada caso y qué malware es.",
+      "objetivo": "Reconocer qué protege la ciberseguridad y los tipos de malware.",
+      "recursos": [
+        "Cuadernillo"
+      ]
     },
     {
       "numero": 19,
       "semana": 2,
       "titulo": "Mi equipo protegido",
       "tipo": "practica",
-      "resumen": "Actualizaciones, permisos de las apps y tu plan de copias de seguridad."
+      "resumen": "La revisión de tu celular y tu plan de copias de seguridad.",
+      "objetivo": "Revisar la seguridad de tu celular y armar un plan de copias.",
+      "recursos": [
+        "Cuadernillo",
+        "Celular"
+      ]
     },
     {
       "numero": 20,
@@ -25,22 +34,32 @@
       "resumen": "Dos mensajes sospechosos: señales de alerta y qué hacer.",
       "recursos": [
         "Cuadernillo"
-      ]
+      ],
+      "objetivo": "Reconocer las señales de una estafa y saber qué hacer si te llega una."
     },
     {
       "numero": 21,
       "semana": 4,
       "titulo": "Mis cuentas seguras",
       "tipo": "practica",
-      "resumen": "Contraseñas seguras, verificación en dos pasos y navegación segura."
+      "resumen": "Contraseñas para ordenar, la privacidad de tus cuentas y tres cambios.",
+      "objetivo": "Crear contraseñas seguras y revisar la privacidad de tus cuentas.",
+      "recursos": [
+        "Cuadernillo",
+        "Celular con internet"
+      ]
     },
     {
       "numero": 22,
       "semana": 5,
-      "titulo": "Equipo de respuesta",
-      "evaluable": true,
+      "titulo": "Equipo de respuesta: simulacro",
       "tipo": "evaluacion",
-      "resumen": "Un simulacro en grupo para responder a un incidente de seguridad."
+      "resumen": "Cuatro tarjetas de incidente y un protocolo de respuesta en grupo.",
+      "objetivo": "Responder en grupo a un incidente de seguridad.",
+      "recursos": [
+        "Cuadernillo"
+      ],
+      "evaluable": true
     }
   ],
   "ayuda": true

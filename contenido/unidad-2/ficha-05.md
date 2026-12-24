@@ -1,37 +1,37 @@
-:::nota Qué vas a lograr
-Reconocer los componentes de un equipo real y qué función cumple cada uno.
+:::nota Para saber
+**RAM**: memoria de trabajo, temporal y **volátil** (se borra al apagar). **ROM**: guarda las instrucciones de arranque (BIOS/UEFI) y es **permanente**. **Almacenamiento**: disco rígido (HDD) o de estado sólido (SSD), donde quedan los archivos. **Placa madre**: conecta todos los componentes.
+
+**Periféricos**: todo lo que no es la CPU ni la memoria principal. Pueden ser de **entrada** (envían datos), de **salida** (reciben datos), de **almacenamiento** (guardan datos) o de **red** (conectan).
 :::
 
-:::nota Seguridad primero
-El gabinete se abre **desenchufado** y con tu docente.
-:::
+### 1 · En grupo, auditá un equipo del laboratorio (apagado y desenchufado). Completá con lo que observan.
 
-## Actividad 1 del cuadernillo
+| Componente | ¿Lo encontramos? | Dato observado (marca, capacidad, ubicación) |
+|---|---|---|
+| Procesador (CPU) |  |  |
+| Memoria RAM |  |  |
+| Placa madre |  |  |
+| Disco (HDD o SSD) |  |  |
+| Fuente de alimentación |  |  |
+| Sistema operativo instalado |  |  |
 
-:::nota Para repasar
-La **RAM** guarda a corto plazo (se borra al apagar); el **disco** guarda a largo plazo; la **fuente** convierte la corriente alterna en continua; la **pila CMOS** mantiene la hora y la configuración.
-:::
+### 2 · Clasificá los periféricos: E (entrada), S (salida), A (almacenamiento), R (red).
 
-### 4 · Uní cada componente con su función.
+| Periférico | Tipo |
+|---|---|
+| Impresora |  |
+| Router |  |
+| Teclado |  |
+| Micrófono |  |
+| Parlante |  |
+| Proyector |  |
+| Pendrive |  |
+| Tarjeta SD |  |
+| Cámara web |  |
+| Placa Wi-Fi |  |
 
-**Componentes**
+### 3 · Desafío digital: ¿cuántos MB tiene tu celular? (Recordá: 1 GB = 1.024 MB)
 
-- Memoria RAM
-- Disco rígido o SSD
-- CPU
-- Fuente de alimentación
-- Pila CMOS
+Ejemplo: 64 GB × 1.024 = 65.536 MB
 
-**Funciones**
-
-- Convierte la corriente alterna en continua
-- Coordina y procesa todas las operaciones
-- Mantiene la hora y la configuración con el equipo apagado
-- Guarda datos a corto plazo; se borra al apagar
-- Guarda los archivos a largo plazo
-
-## En clase
-
-1. En grupos, hagan la auditoría de un equipo del laboratorio.
-2. Cada grupo comparte un hallazgo.
-3. Calculá la capacidad de tu celular.
+Mi celular tiene ______ GB → cuenta: ____________

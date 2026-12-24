@@ -1,39 +1,43 @@
-:::nota Qué vas a lograr
-Planificar el mantenimiento preventivo de una PC y escribir un protocolo en grupo.
+:::nota Para saber
+El **mantenimiento preventivo** son tareas programadas para conservar el equipo y evitar fallas. El **correctivo** se hace cuando el equipo ya falló. Antes de abrir una PC: apagarla, **desenchufarla**, descargar la electricidad estática (pulsera antiestática o tocar el gabinete metálico) y trabajar en un lugar limpio y seco.
 :::
 
-:::nota Esta ficha se evalúa
-El protocolo es el **trabajo 2**. Se hace en grupos de 3 o 4 y se entrega en Classroom.
-:::
+### 1 · En grupo, escriban el borrador de un protocolo para limpiar una PC de escritorio. Después lo pasan a un documento de Drive.
 
-## Para empezar
+**1.** Medidas de seguridad e higiene
 
-«Mi compu anda lenta, ¿qué hago?»
+**2.** Herramientas e insumos
 
-## Actividad 2 del cuadernillo
+| Herramienta o insumo | ¿Para qué sirve? |
+|---|---|
+|  |  |
+|  |  |
+|  |  |
+|  |  |
 
-:::nota Para repasar
-**Mantenimiento preventivo**: tareas programadas para evitar fallas (el **correctivo** se hace cuando el equipo ya falló). Antes de abrir una PC: apagarla, **desenchufarla**, descargar la estática y trabajar en un lugar limpio. Herramientas: destornilladores, pulsera antiestática, pincel, alcohol isopropílico, paño de microfibra, pasta térmica, goma blanca para los contactos de la RAM.
-:::
+**3.** Fase 1: apertura y diagnóstico visual
 
-### 3 · Protocolo del laboratorio. Armá una lista de 8 tareas de mantenimiento preventivo (4 de hardware y 4 de software) e indicá su frecuencia.
+**4.** Fase 2: limpieza (RAM, pila CMOS, fuente, cooler y pasta térmica, placa madre)
 
-| Tarea | Hardware / Software | Frecuencia (diaria, mensual, anual) |
+**5.** Fase 3: cierre y verificación
+
+**6.** Alertas técnicas (¡nunca…!)
+
+### 2 · Uso de IA. Si usaron IA para mejorar la redacción, declárenlo.
+
+| Herramienta usada | ¿Qué le pedimos? | ¿Qué cambiamos nosotros después? |
 |---|---|---|
-| 1. | | |
-| 2. | | |
-| 3. | | |
-| 4. | | |
-| 5. | | |
-| 6. | | |
-| 7. | | |
-| 8. | | |
+|  |  |  |
 
-### 4 · Escribí en orden las tres fases de una limpieza interna de PC y una alerta técnica para cada fase.
+### 3 · ¿Preventivo (P) o correctivo (C)?
 
-## Trabajo 2: el protocolo en grupo
+| Situación | P / C |
+|---|---|
+| Limpiar el polvo del cooler cada seis meses |  |
+| Cambiar el disco porque no enciende la PC |  |
+| Reinstalar el sistema porque no arranca |  |
 
-Escriban un protocolo de mantenimiento preventivo de una PC de escritorio con cuatro partes: medidas de seguridad, herramientas e insumos, procedimiento en fases y alertas técnicas. Pueden mejorar la redacción con IA, indicando al final cómo la usaron.
+## Cómo se evalúa
 
 | Criterio | Logrado | En proceso | No logrado |
 |---|---|---|---|

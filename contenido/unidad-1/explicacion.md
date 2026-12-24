@@ -26,6 +26,7 @@ Los nombres fueron cambiando a medida que cambió lo que podíamos hacer.
 
 - **TIC**: Tecnologías de la Información y la Comunicación. El foco está en **comunicar**.
 - **NTIC**: se suma la N de «nuevas», con la computación y la digitalización masiva. El foco está en **digitalizar**.
+- **NTIT**: el foco pasa a estar en **transmitir**.
 - **NTICx**: Nuevas Tecnologías de la Información y la Conectividad. El foco está en **estar conectados**.
 
 La **X** representa la conectividad. Ya no usamos una herramienta para mandar un mensaje y listo: los dispositivos, las personas y las plataformas están interconectados casi todo el tiempo y desde cualquier lugar.
@@ -97,4 +98,4 @@ Antes de usarla, hacele cinco preguntas: ¿qué sitio es? ¿Quién la escribió?
 - El hardware se toca, el software da las instrucciones y el infoware es el contenido.
 - Estar alfabetizado digitalmente suma tres saberes: técnico, informacional y ciudadano.
 
-*Fuentes: presentación de la materia «Alfabetización informática», cuadernillo de intensificación de la materia (2026) y Diseño Curricular de NTICx, 4.º año (DGCyE, Provincia de Buenos Aires, 2010).*
+*Fuentes: presentación de la materia «Alfabetización informática», cuadernillo anual de la materia (2027) y Diseño Curricular de NTICx, 4.º año (DGCyE, Provincia de Buenos Aires, 2010).*

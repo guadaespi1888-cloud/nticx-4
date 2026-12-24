@@ -178,4 +178,4 @@ Si usás aire comprimido, aplicalo en ráfagas cortas, con el envase en posició
 - El sistema operativo es el intermediario entre vos y el hardware.
 - Prevenir es más barato que reparar.
 
-*Fuentes: presentación «Alfabetización informática» y guía «Tipos de computadoras y sus partes», de la materia. Cuadernillo de intensificación de la materia (2026). Educ.ar, sobre Huayra. Presidencia de la Nación, 2015, sobre Conectar Igualdad. Guías de limpieza de HP y Corsair.*
+*Fuentes: presentación «Alfabetización informática» y guía «Tipos de computadoras y sus partes», de la materia. Cuadernillo anual de la materia (2027). Educ.ar, sobre Huayra. Presidencia de la Nación, 2015, sobre Conectar Igualdad. Guías de limpieza de HP y Corsair.*

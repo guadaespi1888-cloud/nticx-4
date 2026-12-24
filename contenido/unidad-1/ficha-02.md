@@ -1,40 +1,49 @@
-:::nota Qué vas a lograr
-Diferenciar un dato de una información, y evaluar si una fuente es confiable.
+:::nota Para saber
+**De TIC a NTICx.** TIC (foco: comunicar) → NTIC (foco: digitalizar) → NTIT (foco: transmitir) → **NTICx** (foco: conectividad). La **«X»** representa la conectividad total: estamos conectados todo el tiempo, desde cualquier lugar y dispositivo.
+
+**Dato**: valor aislado, sin procesar. *Ej.: «25».* **Información**: datos procesados que tienen significado. *Ej.: «La temperatura actual es de 25 grados».*
+
+**Computación**: transformar datos en información mediante algoritmos. **Informática**: ciencia que estudia el tratamiento automático de la información. **Telemática**: une telecomunicaciones e informática para enviar y recibir datos. **Ofimática**: herramientas informáticas para tareas de oficina.
 :::
 
-## Para empezar
+### 1 · Completá el foco de cada etapa.
 
-«25» y «La temperatura es de 25 grados»: ¿qué cambia?
+| Etapa | Foco |
+|---|---|
+| TIC |  |
+| NTIC |  |
+| NTIT |  |
+| NTICx |  |
 
-## Actividad 1 del cuadernillo
+¿Qué representa la «X»?
 
-:::nota Para repasar
-**NTICx**: la «X» es la conectividad. **Dato**: valor aislado («25»); **información**: datos con significado («hoy hace 25 °C»).
-:::
-
-### 3 · Marcá D (dato) o I (información).
+### 2 · Marcá si es dato (D) o información (I).
 
 | Expresión | D / I |
 |---|---|
-| «36,5» | |
-| «Tu temperatura es 36,5 °C» | |
-| «Martes» | |
-| «La evaluación es el martes» | |
+| «1.200» |  |
+| «El alfajor cuesta $1.200» |  |
+| «Martes» |  |
+| «La evaluación es el martes» |  |
+| «36,5» |  |
+| «Tu temperatura es 36,5 °C: no tenés fiebre» |  |
+| «Azul» |  |
+| «El equipo azul ganó 3 a 1» |  |
 
-La segunda parte de esta consigna está en la [ficha 3](#/ficha/3).
+### 3 · Uní cada concepto con su ejemplo.
 
-### 5 · Evaluación de fuentes. Buscá dos artículos sobre un mismo tema tecnológico (por ejemplo, el uso de celulares en la escuela) y completá. Después, justificá cuál usarías para un trabajo escolar.
+| Concepto | Letra |
+|---|---|
+| Informática |  |
+| Telemática |  |
+| Ofimática |  |
+| Computación |  |
 
-| | Artículo 1 | Artículo 2 |
-|---|---|---|
-| Título y sitio | | |
-| Autor | | |
-| Fecha | | |
-| Fuentes que cita | | |
-| Intención (informar, vender, opinar) | | |
+**Ejemplo**
 
-¿Cuál elegirías y por qué?
+- **a)** Hacer un presupuesto en una planilla de cálculo
+- **b)** Estudiar cómo se ordena y procesa la información
+- **c)** Una app que calcula tu promedio a partir de tus notas
+- **d)** Mandar un correo electrónico con un archivo adjunto
 
-:::nota Necesita internet
-Para buscar los artículos necesitás conexión. El resto de la ficha la hacés sin datos.
-:::
+### 4 · Escribí un ejemplo propio de telemática y uno de ofimática que uses en la escuela.

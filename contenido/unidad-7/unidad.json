@@ -8,29 +8,35 @@
       "semana": 9,
       "titulo": "¿Cómo aprende una máquina?",
       "tipo": "practica",
-      "resumen": "Datos, patrones, predicción y corrección: cómo aprende una IA."
+      "resumen": "El esquema de cómo aprende una IA y sus tipos.",
+      "objetivo": "Explicar cómo aprende una IA y diferenciar la específica de la generativa.",
+      "recursos": [
+        "Cuadernillo"
+      ]
     },
     {
       "numero": 26,
       "semana": 10,
       "titulo": "Usar la IA con criterio",
       "tipo": "practica",
-      "resumen": "El TP «De los bits a la inteligencia artificial», con sus cuatro ejes.",
+      "resumen": "Un caso para analizar, una respuesta para verificar y el modelo de declaración.",
       "recursos": [
-        "Un documento de texto",
-        "Fuentes confiables"
-      ]
+        "Cuadernillo",
+        "Internet para verificar la respuesta"
+      ],
+      "objetivo": "Reconocer los riesgos de la IA y usarla de forma responsable."
     },
     {
       "numero": 27,
       "semana": 11,
-      "titulo": "Mi dieta digital",
+      "titulo": "Tecnología persuasiva y mi dieta digital",
       "tipo": "practica",
-      "resumen": "Los mecanismos de tu app preferida y cómo la cambiarías.",
+      "resumen": "Tu tiempo de pantalla, detectives del diseño, el documental y tu plan.",
       "recursos": [
         "Cuadernillo",
         "Celular"
-      ]
+      ],
+      "objetivo": "Reconocer las estrategias que captan tu atención y armar tu dieta digital."
     }
   ]
 }

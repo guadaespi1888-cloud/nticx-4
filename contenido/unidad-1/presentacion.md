@@ -30,6 +30,7 @@ Decidí primero y después tocá.
 
 - **TIC:** comunicar.
 - **NTIC:** digitalizar.
+- **NTIT:** transmitir.
 - **NTICx:** estar conectados.
 ---
 # ¿Qué es la X?

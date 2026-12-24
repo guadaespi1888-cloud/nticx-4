@@ -1,22 +1,24 @@
-:::nota Qué vas a lograr
-Clasificar señales analógicas y digitales, y justificar cada elección.
+:::nota Para saber
+Una **señal analógica** es continua: puede tomar infinitos valores (el sonido, la temperatura, la luz, la velocidad). Una **señal digital** es discreta: representa la información con valores separados, en general 0 y 1 (una canción MP3, una imagen en el celular, un archivo).
+
+![Una señal analógica, que es una onda continua, y una señal digital, que salta entre 0 y 1](imagenes/senales.svg)
 :::
 
-## Actividad 6 del cuadernillo
+### 1 · Completá el cuadro.
 
-:::nota Para repasar
-Una **señal analógica** es continua (sonido, temperatura, luz). Una **señal digital** es discreta: usa valores separados, en general 0 y 1.
-:::
-
-![Señal analógica: una curva continua. Señal digital: una línea que salta entre 0 y 1](imagenes/senales.svg)
-
-### 1 · Clasificá y justificá en una oración con «valores continuos» o «valores discretos».
-
-| Situación | A / D | Justificación |
+| Situación | Analógica / Digital | Justificación |
 |---|---|---|
-| La aguja de un velocímetro antiguo | | |
-| Un audio de WhatsApp | | |
-| El mercurio de un termómetro clásico | | |
-| Una foto de una cámara digital | | |
-| El sonido de una guitarra en el aire | | |
-| El código de barras de un paquete | | |
+| La voz humana al hablar por un micrófono |  |  |
+| Una foto guardada en el celular |  |  |
+| La temperatura en un termómetro de mercurio |  |  |
+| Una canción en MP3 |  |  |
+| La televisión abierta antigua |  |  |
+| Un mensaje de WhatsApp |  |  |
+| Un reloj de agujas |  |  |
+| Un disco de vinilo |  |  |
+
+### 2 · Nombrá un objeto de tu casa que haya pasado de analógico a digital. ¿Qué ganamos y qué perdimos?
+
+## Para cerrar
+
+¿Por qué la computadora necesita convertir las señales analógicas en digitales?

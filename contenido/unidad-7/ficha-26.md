@@ -1,30 +1,30 @@
-:::nota Qué vas a lograr
-Explicar el recorrido técnico de una consulta a una IA y tomar una postura sobre sus riesgos.
+:::nota Para saber
+**Riesgos**: el **sesgo algorítmico** (si los datos son discriminatorios, la IA repite y amplifica esos prejuicios); la **trampa de lo verosímil** (respuestas que parecen ciertas pero son falsas); los **deepfakes** (videos, voces o imágenes alterados para engañar o dañar) y la **clonación de voz**, que usan los estafadores para hacerse pasar por un familiar que pide dinero. Ante la duda, cortá y llamá vos a la persona.
+
+**Ética**: declarar siempre cuándo y cómo usaste IA; no reemplazar tu pensamiento propio; no usarla para dañar ni discriminar. En 2024 la Unión Europea aprobó la primera ley integral sobre IA.
 :::
 
-## Actividad 10 del cuadernillo: TP integrador «De los bits a la inteligencia artificial»
+### 1 · Análisis de caso (en parejas). Elijan uno y respondan.
 
-:::nota Consigna
-Un usuario abre un asistente de inteligencia artificial y escribe: *«¿Cómo va a estar el clima mañana?»*. Recibe una respuesta en texto. Explicá el recorrido técnico y crítico de esa interacción en **un documento de texto con portada, títulos, subtítulos y fuentes**, integrando los cuatro ejes.
-:::
+- **A.** Se viraliza una foto falsa de un famoso en una situación que nunca ocurrió.
+- **B.** Un alumno entrega un trabajo hecho entero con IA, sin leerlo.
+- **C.** Un sistema que elige candidatos para un trabajo descarta más mujeres que varones.
 
-:::nota Para repasar
-**La IA no piensa ni «sabe»**: es software que aprende de muchos **datos de entrenamiento**, **reconoce patrones** y hace **predicciones**, y se corrige cuando se equivoca. Riesgos: **sesgos**, respuestas falsas pero creíbles, **deepfakes**, privacidad de los datos que cargamos. Si la usás en un trabajo, **declarás cómo**.
-:::
+| Pregunta | Respuesta |
+|---|---|
+| ¿Qué tipo de IA interviene? |  |
+| ¿Con qué datos aprendió? |  |
+| ¿Qué riesgo aparece? (nombralo) |  |
+| ¿Qué debería hacerse? |  |
 
-### 1 · Eje 1 · De la tecla al bit. ¿Qué pasa al presionar una tecla? ¿Por qué la computadora solo procesa 0 y 1? Convertí 75 (código ASCII de la letra K) a binario con procedimiento y verificación.
+### 2 · Verificación. Hagan una pregunta a un asistente de IA sobre un tema de la materia y comprueben la respuesta en una fuente confiable.
 
-### 2 · Eje 2 · Señales y digitalización. Si dictara la pregunta por micrófono, ¿qué tipo de señal es su voz y en qué se transforma? Describí las 4 etapas.
-
-### 3 · Eje 3 · Cómo funciona la IA. Refutá con argumentos técnicos: «La IA piensa y sabe las respuestas como un ser humano». Explicá datos de entrenamiento y reconocimiento de patrones.
-
-### 4 · Eje 4 · Reflexión ética. Elegí un desafío (sesgos, privacidad, deepfakes o derechos de autor), dá un ejemplo concreto y escribí tu postura sobre qué cuidados o límites debería haber.
-
-## Cómo se evalúa
-
-| Criterio | Logrado | En proceso | No logrado |
+| Pregunta | Respuesta de la IA (resumida) | Fuente consultada | ¿Era correcta? |
 |---|---|---|---|
-| Bits y digitalización | Conversión correcta y verificada; 4 etapas explicadas | Con algún error | Ausente o incorrecto |
-| Funcionamiento de la IA | Explica datos, patrones y predicción | Explicación general | Repite el mito |
-| Reflexión ética | Ejemplo concreto y postura fundada | Postura sin fundamento | Ausente |
-| Formato y fuentes | Portada, títulos, fuentes y uso de IA declarado | Incompleto | Sin formato ni fuentes |
+|  |  |  |  |
+
+### 3 · Modelo de declaración de uso de IA para tus trabajos.
+
+:::nota Modelo
+En este trabajo usé __________ para __________. Revisé y cambié __________. Las ideas y conclusiones son mías.
+:::

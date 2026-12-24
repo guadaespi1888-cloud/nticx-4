@@ -36,7 +36,8 @@ function figura(alt, ruta, carpeta, archivo) {
 }
 function linea(t) {
   return esc(t)
-    .replace(/`([^`]+)`/g, '<code>$1</code>')
+    // Dentro de `código`, el asterisco es una multiplicación y no letra inclinada.
+    .replace(/`([^`]+)`/g, (_, c) => `<code>${c.replace(/\*/g, '&#42;')}</code>`)
     .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
     .replace(/\*([^*]+)\*/g, '<em>$1</em>')
     .replace(/\[([^\]]+)\]\(([^)]+)\)/g, (_, a, u) => /^https?:/.test(u)
@@ -70,7 +71,9 @@ function formato(texto, carpeta, archivo) {
         const f = [];
         while (i < L.length && /^\|/.test(L[i])) f.push(L[i++].trim().replace(/^\||\|$/g, '').split('|').map(c => c.trim()));
         const [cab, , ...cuerpo] = f;
-        h += `<div class="tabla" tabindex="0" role="region" aria-label="Tabla"><table><thead><tr>${cab.map(c => `<th scope="col">${linea(c)}</th>`).join('')}</tr></thead><tbody>${cuerpo.map(r => `<tr>${r.map((c, k) => k ? `<td data-t="${esc(cab[k] || '')}">${linea(c)}</td>` : `<th scope="row">${linea(c)}</th>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+        // Las posiciones binarias y las planillas de cálculo no se apilan en el celular: se ven como planilla.
+        const bin = cab.filter(c => /^\d+$|^[A-F] · |\([A-F]\)$|^Semana \d$/.test(c)).length > 3;
+        h += `<div class="tabla${bin ? ' bin' : ''}" tabindex="0" role="region" aria-label="Tabla"><table><thead><tr>${cab.map(c => `<th scope="col">${linea(c)}</th>`).join('')}</tr></thead><tbody>${cuerpo.map(r => `<tr>${r.map((c, k) => k ? `<td data-t="${esc(cab[k] || '')}">${linea(c)}</td>` : c ? `<th scope="row">${linea(c)}</th>` : `<td data-t="${esc(cab[k])}"></td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
         continue;
       }
       if (/^(- |\d+\. )/.test(l)) {
@@ -79,7 +82,7 @@ function formato(texto, carpeta, archivo) {
         while (i < L.length && re.test(L[i])) {
           let t = L[i++].replace(re, '');
           while (i < L.length && /^ {2,}\S/.test(L[i])) t += ' ' + L[i++].trim();
-          li += `<li>${linea(t)}</li>`;
+          li += /^\[ \] /.test(t) ? `<li class="paso">${linea(t.slice(4))}</li>` : `<li>${linea(t)}</li>`;
         }
         h += num ? `<ol${desde > 1 ? ` start="${desde}"` : ''}>${li}</ol>` : `<ul>${li}</ul>`;
         continue;
@@ -102,7 +105,7 @@ function conDatos(p) {
   return { d, texto: m[2] };
 }
 const plano = h => h.replace(/<svg[\s\S]*?<\/svg>/g, ' ').replace(/<button[\s\S]*?<\/button>/g, ' ').replace(/<[^>]+>/g, ' ')
-  .replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
+  .replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#42;/g, '*').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
 
 // ---------- Lectura del contenido ----------
 const curso = json(path.join(contenido, 'curso.json'));
@@ -129,9 +132,7 @@ for (let n = 1; n <= 8; n++) {
     if (!html) faltan.push(`Ficha ${f.numero}: ${f.titulo}`);
     else buscador.push({ r: `#/ficha/${f.numero}`, t: `Ficha ${f.numero}: ${f.titulo}`, u: n, x: plano(html) });
     if (!['practica', 'investigacion', 'evaluacion'].includes(f.tipo)) errores.push(`Ficha ${f.numero}: el tipo tiene que ser practica, investigacion o evaluacion`);
-    // El objetivo sale del primer recuadro de la ficha: «Qué vas a lograr».
-    const o = html && html.match(/^<aside class="nota"><strong>[^<]*<\/strong><p>(.*?)<\/p>/);
-    return { ...f, objetivo: o ? plano(o[1]) : '', html };
+    return { ...f, html };
   });
   if (!exp) faltan.push(`Unidad ${n}: explicación`);
   else exp.split(/(?=<h2>)/).forEach((s, k) => {

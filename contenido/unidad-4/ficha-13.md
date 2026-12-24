@@ -1,26 +1,35 @@
-:::nota Qué vas a lograr
-Reconocer los componentes de una red y el orden de colores de un cable.
+:::nota Para saber
+Una **red informática** es un conjunto de dispositivos conectados para compartir información y recursos. Según su alcance: **LAN** (local: una casa, una escuela), **MAN** (una ciudad), **WAN** (un país o el mundo; internet es la más grande). Pueden ser **cableadas** o **inalámbricas** (Wi-Fi, Bluetooth).
+
+**Módem**: conecta la red con el proveedor de internet. **Router**: dirige la información entre redes y reparte la conexión. **Switch**: conecta varios equipos dentro de una red local. **Access point**: da acceso inalámbrico. **Placa de red**: permite que cada equipo se conecte.
 :::
 
-## Actividad 3 del cuadernillo
+### 1 · Uní cada dispositivo con su función.
 
-:::nota Para repasar
-Una **red** conecta dispositivos para compartir información. **LAN** (local), **MAN** (ciudad), **WAN** (país o mundo; internet).
-
-**Módem**: conecta con el proveedor de internet. **Router**: dirige la información y reparte la conexión. **Switch**: une equipos de una red local con cable. **Access point**: da acceso inalámbrico. **Placa de red**: conecta cada equipo. **Cable UTP**: 4 pares trenzados con fichas RJ45.
-:::
-
-### 3 · Nombrá 4 componentes físicos de la red de la escuela y explicá en una oración qué hace cada uno.
-
-| Componente | ¿Qué función cumple? |
+| Dispositivo | Letra |
 |---|---|
-| 1. | |
-| 2. | |
-| 3. | |
-| 4. | |
+| Router |  |
+| Switch |  |
+| Módem |  |
+| Access point |  |
+| Placa de red |  |
 
-### 4 · Cableado. Escribí el orden de colores de la norma T568B (pin 1 a pin 8). ¿Qué cable se obtiene si un extremo es T568A y el otro T568B?
+**Función**
 
-| Pin | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
-|---|---|---|---|---|---|---|---|---|
-| Color | | | | | | | | |
+- **a)** Conecta varios equipos de una misma red local con cable
+- **b)** Permite que un equipo se conecte a la red
+- **c)** Dirige la información y reparte la conexión
+- **d)** Conecta la red con el proveedor de internet
+- **e)** Da acceso inalámbrico a la red
+
+### 2 · ¿LAN, MAN o WAN?
+
+| Ejemplo | Tipo |
+|---|---|
+| Las computadoras del laboratorio de la escuela |  |
+| Internet |  |
+| La red de cámaras de seguridad de un municipio |  |
+| El Wi-Fi de tu casa |  |
+| La red de sucursales de un banco en todo el país |  |
+
+### 3 · Dibujá la red de tu casa o de la escuela: dispositivos, router y conexiones (con cable o inalámbricas).

@@ -8,42 +8,58 @@
       "semana": 14,
       "titulo": "¿Qué es una red?",
       "tipo": "practica",
-      "resumen": "Los componentes de la red de la escuela y el orden de colores de un cable.",
+      "resumen": "Dispositivos y funciones, LAN, MAN o WAN, y el dibujo de tu red.",
       "recursos": [
         "Cuadernillo"
-      ]
+      ],
+      "objetivo": "Reconocer los tipos de redes y la función de cada dispositivo."
     },
     {
       "numero": 14,
       "semana": 15,
-      "titulo": "Topologías",
+      "titulo": "Topologías e internet",
       "tipo": "practica",
-      "resumen": "Estrella, bus, anillo y malla, y el caso de un hospital.",
+      "resumen": "Estrella, bus, anillo y malla, el caso de un hospital y la nube.",
       "recursos": [
         "Cuadernillo"
-      ]
+      ],
+      "objetivo": "Comparar topologías y elegir la adecuada para un caso."
     },
     {
       "numero": 15,
       "semana": 16,
       "titulo": "Trabajar en la nube",
       "tipo": "practica",
-      "resumen": "Google Drive: carpetas, permisos, comentarios e historial de versiones."
+      "resumen": "Permisos de Google Drive y un paso a paso para preparar el documento del grupo.",
+      "objetivo": "Compartir un documento con el permiso adecuado y trabajar en grupo.",
+      "recursos": [
+        "Cuadernillo",
+        "Computadora con internet"
+      ]
     },
     {
       "numero": 16,
       "semana": 17,
-      "titulo": "TP integrador",
-      "evaluable": true,
+      "titulo": "TP integrador «Del bit a la red»",
       "tipo": "evaluacion",
-      "resumen": "«Del bit a la red»: el recorrido de una foto de un celular a otro."
+      "resumen": "Cómo viaja una foto de un celular a otro: ejes, esquema y criterios.",
+      "objetivo": "Explicar en grupo cómo viaja una foto, de los bits a la red.",
+      "recursos": [
+        "Documento de Google Docs",
+        "Internet"
+      ],
+      "evaluable": true
     },
     {
       "numero": 17,
       "semana": 18,
-      "titulo": "Autoevaluación",
+      "titulo": "Autoevaluación del 1.er cuatrimestre",
       "tipo": "practica",
-      "resumen": "Autoevaluación del 1.er cuatrimestre."
+      "resumen": "Cómo te sentís con cada tema y qué mejorarías.",
+      "objetivo": "Revisar lo que aprendiste en el cuatrimestre.",
+      "recursos": [
+        "Cuadernillo"
+      ]
     }
   ]
 }

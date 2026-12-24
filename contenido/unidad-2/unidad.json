@@ -8,59 +8,61 @@
       "semana": 4,
       "titulo": "Entrada, proceso y salida",
       "tipo": "practica",
-      "resumen": "El recorrido de un dato, desde que tocás una tecla hasta que aparece la letra.",
+      "resumen": "Un esquema para completar, el recorrido de un audio y las partes de la CPU.",
       "recursos": [
-        "Carpeta"
-      ]
+        "Cuadernillo"
+      ],
+      "objetivo": "Reconocer el ciclo de entrada, proceso y salida, y qué hace cada parte de la CPU."
     },
     {
       "numero": 5,
       "semana": 5,
       "titulo": "Auditoría de un equipo",
       "tipo": "investigacion",
-      "resumen": "Cada componente con su función, y la auditoría de un equipo del laboratorio.",
+      "resumen": "La auditoría de un equipo del laboratorio, periféricos para clasificar y un desafío de MB.",
       "recursos": [
+        "Cuadernillo",
         "Equipo del laboratorio, desenchufado",
-        "Carpeta",
         "Celular"
-      ]
+      ],
+      "objetivo": "Reconocer los componentes de una computadora y clasificar los periféricos."
     },
     {
       "numero": 6,
       "semana": 6,
       "titulo": "Cuatro equipos, cuatro usos",
-      "evaluable": true,
       "tipo": "evaluacion",
       "resumen": "Un cuadro comparativo de cuatro equipos y tres casos para resolver.",
       "recursos": [
         "Cuadernillo",
         "Guía «Tipos de computadoras y sus partes»"
-      ]
+      ],
+      "objetivo": "Comparar cuatro tipos de computadoras y elegir la que conviene para cada caso.",
+      "evaluable": true
     },
     {
       "numero": 7,
       "semana": 7,
       "titulo": "El sistema operativo y los intrusos",
-      "tipo": "investigacion",
-      "resumen": "El sistema operativo de tu celular y el de tu computadora.",
+      "tipo": "practica",
+      "resumen": "El sistema operativo de tus equipos y cinco situaciones con malware.",
       "recursos": [
-        "Celular",
-        "Computadora",
-        "Carpeta"
-      ]
+        "Cuadernillo"
+      ],
+      "objetivo": "Reconocer sistemas operativos propietarios y libres, e identificar tipos de malware."
     },
     {
       "numero": 8,
       "semana": 8,
-      "titulo": "Protocolo de mantenimiento",
-      "evaluable": true,
+      "titulo": "Protocolo de mantenimiento preventivo",
       "tipo": "evaluacion",
-      "resumen": "Ocho tareas de mantenimiento preventivo, las fases de una limpieza y el protocolo en grupo.",
+      "resumen": "El protocolo en grupo para limpiar una PC, y tres situaciones para clasificar.",
       "recursos": [
         "Cuadernillo",
-        "Grupo de 3 o 4",
         "Documento compartido en Drive"
-      ]
+      ],
+      "objetivo": "Escribir en grupo un protocolo de mantenimiento preventivo.",
+      "evaluable": true
     }
   ],
   "presentacion": "El camino de un dato, la CPU, las memorias, los cuatro equipos y el mantenimiento."

@@ -12,13 +12,13 @@ titulo: Agenda
 
 ## Cuánto pesa cada parte
 
-Son porcentajes orientativos de la nota de cada cuatrimestre.
+| Parte de la nota | Peso | Qué incluye |
+|---|---|---|
+| Trabajo de clase y cuadernillo | 30 % | Fichas completas, participación, puesta en común, autoevaluación |
+| Prácticas y trabajos parciales | 30 % | Cuadro comparativo, protocolo, práctica de binario, simulacro, investigación, planilla |
+| Trabajo integrador o proyecto | 40 % | TP «Del bit a la red» (1.er cuatrimestre) · Proyecto «Radiografía digital del curso» (2.º cuatrimestre) |
 
-| Parte | Peso |
-|---|---|
-| Trabajo de clase y cuadernillo | 30 % |
-| Prácticas y trabajos parciales | 30 % |
-| Trabajo integrador o proyecto | 40 % |
+En cada cuatrimestre hay un **pre-informe**, a mitad de camino, con una valoración de cómo vas, y un **cierre** con nota.
 
 ## Para acreditar el año
 
@@ -38,9 +38,12 @@ La escala, la nota de aprobación y las instancias de recuperación son las que 
 
 ## Cómo se entrega
 
+- Te unís a la clase de NTICx con el código que da la docente, desde tu propia cuenta.
 - La entrega oficial es siempre en **Google Classroom**. Esta app no envía nada.
 - Cada integrante entrega desde su cuenta, también en los trabajos grupales. Una entrega hecha desde la cuenta de otra persona no cuenta como propia.
 - El archivo se llama `Apellido_Nombre_Trabajo` o `Grupo_N_Trabajo`.
+- Las devoluciones llegan por comentario privado en la misma tarea. Si hay que rehacer algo, se vuelve a entregar ahí.
 - No se reciben trabajos por WhatsApp ni por mail.
 - ¿Sin conexión? Avisá antes de la fecha, entregá en pendrive o impreso y subilo apenas puedas.
+- Cuidá tu cuenta: no compartas la contraseña y cerrá la sesión en las computadoras de la escuela.
 - Copiar entre grupos o usar IA sin declararla en un trabajo integrador implica rehacerlo.

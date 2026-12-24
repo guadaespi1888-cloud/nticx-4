@@ -6,43 +6,47 @@
     {
       "numero": 9,
       "semana": 10,
-      "titulo": "Ceros y unos",
+      "titulo": "Ceros y unos: de decimal a binario",
       "tipo": "practica",
-      "resumen": "De decimal a binario, paso a paso, con verificación.",
+      "resumen": "Seis números para convertir, tu edad en binario y el juego de tarjetas.",
       "recursos": [
         "Cuadernillo"
-      ]
+      ],
+      "objetivo": "Convertir números de decimal a binario."
     },
     {
       "numero": 10,
       "semana": 11,
-      "titulo": "¿Cuánto entra?",
+      "titulo": "De binario a decimal · ¿Cuánto entra?",
       "tipo": "practica",
-      "resumen": "De binario a decimal, y cuántas fotos entran en un celular.",
+      "resumen": "La tabla de posiciones, equivalencias y problemas de capacidad.",
       "recursos": [
         "Cuadernillo"
-      ]
+      ],
+      "objetivo": "Convertir de binario a decimal y usar las unidades de medida."
     },
     {
       "numero": 11,
       "semana": 12,
       "titulo": "¿Analógica o digital?",
       "tipo": "practica",
-      "resumen": "Señales analógicas y digitales: ejemplos para clasificar y justificar.",
+      "resumen": "Ocho situaciones para clasificar y justificar.",
       "recursos": [
         "Cuadernillo"
-      ]
+      ],
+      "objetivo": "Diferenciar señales analógicas y digitales."
     },
     {
       "numero": 12,
       "semana": 13,
-      "titulo": "Digitalizar paso a paso",
-      "evaluable": true,
+      "titulo": "Digitalizar paso a paso · Práctica integradora",
       "tipo": "evaluacion",
-      "resumen": "La ruta del sonido, y por qué una foto en alta resolución pesa más.",
+      "resumen": "Las cuatro etapas de la digitalización, un dibujo en píxeles y la práctica que se evalúa.",
       "recursos": [
         "Cuadernillo"
-      ]
+      ],
+      "objetivo": "Explicar cómo se digitaliza la información y resolver conversiones.",
+      "evaluable": true
     }
   ]
 }

@@ -1,24 +1,32 @@
-:::nota Qué vas a lograr
-Pasar de binario a decimal y calcular cuánto entra en un dispositivo.
+:::nota Para saber
+**Binario a decimal**: cada posición vale el doble que la de su derecha (1, 2, 4, 8, 16, 32, 64, 128…). Sumá los valores de las posiciones que tienen un 1.
+
+Ejemplo: 1010 → 8 + 0 + 2 + 0 = **10**
+
+**Unidades de medida**: 1 byte (B) = 8 bits · 1 KB = 1.024 B · 1 MB = 1.024 KB · 1 GB = 1.024 MB · 1 TB = 1.024 GB · 1 PB = 1.024 TB.
 :::
 
-## Actividad 5 del cuadernillo: paso a paso obligatorio
+### 1 · Convertí a decimal. Usá la tabla de posiciones.
 
-:::nota Para repasar
-**Binario a decimal**: cada posición vale el doble que la anterior (128, 64, 32, 16, 8, 4, 2, 1). Sumá las posiciones que tienen 1. Ej.: 1010 = 8 + 2 = **10**.
+| Binario | 128 | 64 | 32 | 16 | 8 | 4 | 2 | 1 | Decimal |
+|---|---|---|---|---|---|---|---|---|---|
+| 1101 |  |  |  |  |  |  |  |  |  |
+| 10011 |  |  |  |  |  |  |  |  |  |
+| 111000 |  |  |  |  |  |  |  |  |  |
+| 1011001 |  |  |  |  |  |  |  |  |  |
+| 11111111 |  |  |  |  |  |  |  |  |  |
 
-**Unidades**: 1 KB = 1.024 bytes · 1 MB = 1.024 KB · 1 GB = 1.024 MB.
-:::
+### 2 · Completá las equivalencias.
 
-### 3 · De binario a decimal, mostrando la suma.
+- 1 byte = ______ bits
+- 2 GB = ______ MB
+- 3 MB = ______ KB
+- 1 TB = ______ GB
 
-| Binario | Suma de posiciones | Decimal |
-|---|---|---|
-| 101010 | | |
-| 1100110 | | |
-| 11111111 | | |
-| 1011001 | | |
+### 3 · Resolvé los problemas.
 
-¿Cuántos valores distintos se pueden representar con 8 bits?
+**a)** Un celular tiene 64 GB libres. Cada foto pesa unos 5 MB. ¿Cuántas fotos entran?
 
-### 4 · Un celular tiene 64 GB libres y cada foto pesa 5 MB. ¿Cuántas fotos entran? Mostrá la cuenta.
+**b)** Una canción pesa 4 MB. ¿Cuántas canciones entran en un pendrive de 8 GB?
+
+**c)** ¿Qué unidad usarías para medir: un mensaje de texto, una película, un disco de 2.000 GB?

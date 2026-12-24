@@ -8,32 +8,34 @@
       "semana": 1,
       "titulo": "¿Técnica, tecnología o innovación?",
       "tipo": "practica",
-      "resumen": "Técnica, tecnología e innovación, tus tres saberes digitales y las normas de seguridad del curso.",
+      "resumen": "Seis ejemplos para clasificar y las normas de seguridad digital del curso.",
       "recursos": [
-        "Carpeta"
-      ]
+        "Cuadernillo"
+      ],
+      "objetivo": "Diferenciar técnica, tecnología e innovación."
     },
     {
       "numero": 2,
       "semana": 2,
       "titulo": "Del dato a la información",
       "tipo": "practica",
-      "resumen": "Dato o información, y cómo evaluar dos fuentes sobre un mismo tema.",
+      "resumen": "De TIC a NTICx, dato o información, y cuatro conceptos para unir con su ejemplo.",
       "recursos": [
-        "Carpeta",
-        "Dos artículos: necesitás internet para buscarlos"
-      ]
+        "Cuadernillo"
+      ],
+      "objetivo": "Distinguir un dato de una información y reconocer qué representa la «X»."
     },
     {
       "numero": 3,
       "semana": 3,
-      "titulo": "Mi vida conectada",
+      "titulo": "Hardware, software e infoware · Mi vida conectada",
       "tipo": "practica",
-      "resumen": "Hardware, software o infoware, y la encuesta «Mi vida conectada».",
+      "resumen": "Doce elementos para clasificar y la encuesta «Mi vida conectada».",
       "recursos": [
-        "Carpeta",
+        "Cuadernillo",
         "Celular con internet, solo para la encuesta"
-      ]
+      ],
+      "objetivo": "Diferenciar hardware, software e infoware, y leer los resultados de una encuesta del curso."
     }
   ],
   "presentacion": "Del fuego al encendedor, qué es la X, y cómo un dato se convierte en información."

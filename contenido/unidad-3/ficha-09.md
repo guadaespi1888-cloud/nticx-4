@@ -1,27 +1,27 @@
-:::nota Qué vas a lograr
-Pasar números de decimal a binario mostrando el procedimiento, y verificar el resultado.
+:::nota Para saber
+Las computadoras funcionan con circuitos que solo tienen dos estados: **apagado (0)** y **encendido (1)**. Por eso usan el **sistema binario** (base 2). Cada 0 o 1 es un **bit**, la unidad mínima de información.
+
+**Decimal a binario**: dividí el número por 2 una y otra vez hasta llegar a 0, anotando los restos. El resultado se lee **de abajo hacia arriba**.
+
+Ejemplo: 45 ÷ 2 = 22 resto **1** · 22 ÷ 2 = 11 resto **0** · 11 ÷ 2 = 5 resto **1** · 5 ÷ 2 = 2 resto **1** · 2 ÷ 2 = 1 resto **0** · 1 ÷ 2 = 0 resto **1** → **45 = 101101**
 :::
 
-## Actividad 5 del cuadernillo: paso a paso obligatorio
+### 1 · Convertí a binario mostrando las divisiones.
 
-:::nota Para repasar
-La computadora usa dos estados: **0** (apagado) y **1** (encendido). Cada uno es un **bit**; 8 bits forman un **byte**.
+- 12 = ____________
+- 20 = ____________
+- 21 = ____________
+- 33 = ____________
+- 78 = ____________
+- 128 = ____________
 
-**Decimal a binario**: dividí por 2 hasta llegar a 0 y leé los restos **de abajo hacia arriba**. Ej.: 45 → restos 1, 0, 1, 1, 0, 1 → **101101**.
-:::
+### 2 · Escribí tu edad en binario.
 
-### 1 · De decimal a binario. Mostrá todas las divisiones y marcá con una flecha el sentido de lectura.
+### 3 · Juego de tarjetas. Cada tarjeta vale el doble que la anterior. Marcá con 1 las que se dan vuelta para formar cada número y con 0 las que no.
 
-- 37
-- 64
-- 115
-- 198
-- 240
-- 75
-
-### 2 · Verificá dos de los resultados anteriores con la tabla de posiciones.
-
-| Número | 128 | 64 | 32 | 16 | 8 | 4 | 2 | 1 | Suma |
-|---|---|---|---|---|---|---|---|---|---|
-| Primero: | | | | | | | | | |
-| Segundo: | | | | | | | | | |
+| Número | 16 | 8 | 4 | 2 | 1 |
+|---|---|---|---|---|---|
+| 13 |  |  |  |  |  |
+| 22 |  |  |  |  |  |
+| 31 |  |  |  |  |  |
+| 9 |  |  |  |  |  |

@@ -6,24 +6,26 @@
     {
       "numero": 23,
       "semana": 6,
-      "titulo": "Investigación colaborativa",
-      "evaluable": true,
+      "titulo": "Investigación colaborativa: peligros en línea",
       "tipo": "investigacion",
-      "resumen": "Un protocolo sobre grooming, sexting o ciberbullying.",
+      "resumen": "Preguntas guía sobre grooming, sexting y ciberbullying.",
       "recursos": [
-        "Cuadernillo",
-        "Una fuente oficial: necesitás internet para consultarla"
-      ]
+        "Documento compartido",
+        "Internet para consultar fuentes"
+      ],
+      "objetivo": "Investigar en grupo un peligro en línea y proponer recomendaciones.",
+      "evaluable": true
     },
     {
       "numero": 24,
       "semana": 7,
-      "titulo": "Convivencia digital",
+      "titulo": "Convivencia digital y leyes",
       "tipo": "practica",
-      "resumen": "Qué puede hacer quien ve una burla en un grupo y quien lo administra.",
+      "resumen": "Un caso, los pasos para pedir ayuda, tres leyes y los acuerdos del curso.",
       "recursos": [
         "Cuadernillo"
-      ]
+      ],
+      "objetivo": "Saber cómo actuar y pedir ayuda, y reconocer qué protege cada ley."
     }
   ],
   "ayuda": true

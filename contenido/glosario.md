@@ -1,30 +1,43 @@
 # Glosario
 
-Un término por línea, así: - **Término**: definición.
-
+Un término por línea, así: - **Alfabetización digital**: conjunto de saberes técnicos, informacionales y ciudadanos para usar la tecnología con criterio.
+- **Algoritmo**: Conjunto ordenado de pasos o reglas para resolver un problema.
 - **All-in-One**: computadora de escritorio con todos los componentes dentro del cuerpo del monitor.
-- **ALU**: unidad aritmético-lógica. La parte de la CPU que hace cuentas y comparaciones.
+- **ALU**: Unidad aritmético-lógica: parte de la CPU que hace cálculos y comparaciones.
 - **Antivirus**: programa que detecta, bloquea y elimina malware.
 - **Arquitectura de Von Neumann**: organización básica de las computadoras: CPU, memoria principal, almacenamiento y dispositivos de entrada y salida.
+- **Binario**: Sistema de numeración en base 2, que usa solo 0 y 1.
 - **BIOS o UEFI**: programa que pone en marcha el hardware antes de que cargue el sistema operativo.
-- **Byte**: unidad de medida digital formada por 8 bits.
-- **Bit**: la unidad mínima de información digital: un 0 o un 1.
+- **Bit**: Unidad mínima de información: un 0 o un 1.
+- **Byte**: Conjunto de 8 bits.
+- **Celda**: Intersección de una fila y una columna en una planilla (por ejemplo, B3).
+- **Ciberbullying**: Agresión intencional y repetida entre pares por medios digitales.
 - **Computación**: transformación de datos en información siguiendo instrucciones paso a paso.
 - **Conectividad**: capacidad de estar conectados. Es lo que representa la X de NTICx.
-- **CPU**: Unidad Central de Proceso, o procesador. Ejecuta las instrucciones.
-- **Dato**: valor suelto, sin contexto.
+- **Copia de seguridad**: Copia de los archivos en otro lugar para recuperarlos si se pierden. Regla 3-2-1: 3 copias, 2 soportes, 1 fuera de casa.
+- **CPU**: Unidad central de procesamiento: el «cerebro» de la computadora.
+- **Dato**: Valor aislado, sin procesar.
+- **Deepfake**: Video, audio o imagen alterados con IA para engañar.
+- **Digitalización**: Proceso de convertir información del mundo real en ceros y unos.
+- **Dirección IP**: Número que identifica a un dispositivo en una red.
+- **Firewall**: Programa o dispositivo que controla qué conexiones entran y salen de un equipo.
+- **FOMO**: Miedo a perderse algo; empuja a revisar el celular constantemente.
 - **Fuente de alimentación**: componente que convierte la corriente alterna del enchufe en la corriente continua que usan las partes de la computadora.
-- **Pila CMOS**: pila de la placa madre que mantiene la hora y la configuración con el equipo apagado.
-- **Alfabetización digital**: conjunto de saberes técnicos, informacionales y ciudadanos para usar la tecnología con criterio.
+- **Fórmula**: Cálculo en una planilla; siempre empieza con «=».
 - **GB (gigabyte)**: unidad de capacidad. En la materia usamos 1 GB = 1.024 MB.
 - **GPU**: unidad de procesamiento gráfico. Procesa imágenes, video y gráficos.
-- **Hardware**: la parte física de un sistema informático, lo que se puede tocar.
+- **Grooming**: Acoso de un adulto a un menor por internet con fines sexuales. Es un delito.
+- **Hardware**: Parte física de un sistema informático.
 - **HDD**: disco rígido. Guarda archivos en discos magnéticos que giran.
-- **Información**: datos procesados que tienen contexto y sentido.
+- **Huella digital**: Rastro de todo lo que hacemos y publicamos en internet.
+- **IA generativa**: Inteligencia artificial que crea contenido nuevo: texto, imágenes, audio.
+- **Información**: Datos procesados que tienen significado.
 - **Informática**: ciencia que estudia el tratamiento automático de la información.
-- **Infoware**: la información en sí, el contenido: videos, documentos, sitios web, bases de datos.
+- **Infoware**: La información misma: el contenido que da sentido al hardware y al software.
+- **Ingeniería social**: Engaño a las personas para que entreguen datos o hagan algo que beneficia al atacante.
 - **Innovación**: mejora o transformación de una tecnología que ya existía.
-- **Malware**: software creado para dañar un equipo o infiltrarse en él.
+- **LAN / MAN / WAN**: Redes de alcance local, metropolitano y amplio.
+- **Malware**: Software malicioso: virus, troyanos, spyware, ransomware.
 - **Mantenimiento correctivo**: el que se hace después de una falla, para reparar.
 - **Mantenimiento preventivo**: el que se hace antes, para evitar fallas.
 - **Netbook**: computadora portátil muy compacta, pensada para tareas básicas.
@@ -32,22 +45,31 @@ Un término por línea, así: - **Término**: definición.
 - **NTICx**: Nuevas Tecnologías de la Información y la Conectividad.
 - **Ofimática**: herramientas informáticas para tareas de oficina.
 - **PC de escritorio**: computadora fija formada por partes separadas: gabinete, monitor, teclado y mouse.
-- **Periférico**: dispositivo que permite recibir, mostrar, guardar o transmitir información.
+- **Periférico**: Dispositivo que intercambia o guarda información con la CPU.
+- **Phishing**: Engaño por mensajes falsos para robar claves o datos.
+- **Pila CMOS**: pila de la placa madre que mantiene la hora y la configuración con el equipo apagado.
 - **Placa madre**: circuito principal que conecta todos los componentes.
-- **RAM**: memoria de trabajo. Guarda lo que se usa en el momento y se borra al cortar la energía.
-- **Ransomware**: malware que secuestra archivos y pide un pago para devolverlos.
+- **RAM**: Memoria temporal y volátil donde trabaja el procesador.
+- **Ransomware**: Malware que cifra los archivos y pide un rescate para liberarlos.
 - **Registros**: memoria muy pequeña y rápida dentro de la CPU.
-- **ROM**: memoria que conserva las instrucciones de arranque aunque se apague el equipo.
-- **Sistema operativo**: programa principal que administra el equipo y permite usar los demás programas.
-- **Software**: los programas y las instrucciones de un sistema informático.
+- **ROM**: Memoria permanente con las instrucciones de arranque (BIOS/UEFI).
+- **Router**: Dispositivo que dirige la información entre redes y reparte la conexión.
+- **Sesgo algorítmico**: Error de una IA que repite prejuicios presentes en sus datos.
+- **Sistema operativo**: Programa principal que administra el equipo y permite usarlo.
+- **Smishing / vishing**: Phishing por SMS o mensajería / por llamada telefónica.
+- **Software**: Parte lógica: programas e instrucciones.
 - **Software libre**: software cuyo código se puede usar, estudiar, modificar y compartir.
 - **Software propietario**: software de código cerrado, controlado por una empresa.
 - **Spyware**: malware que espía lo que hacés sin que te enteres.
 - **SSD**: disco de estado sólido. No tiene partes móviles y es más rápido que un HDD.
-- **Técnica**: conjunto de procedimientos y habilidades para hacer una tarea.
 - **Tecnología**: aplicación del conocimiento científico y la técnica para resolver problemas o cubrir necesidades.
+- **Tecnología persuasiva**: Diseño pensado para captar nuestra atención y que pasemos más tiempo en una app.
 - **Telemática**: unión de las telecomunicaciones y la informática para enviar y recibir datos a distancia.
 - **TIC**: Tecnologías de la Información y la Comunicación.
+- **Topología**: Forma en que se conectan los equipos de una red.
 - **Troyano**: malware que se disfraza de programa útil.
+- **Técnica**: conjunto de procedimientos y habilidades para hacer una tarea.
+- **Término**: definición.
 - **Unidad de control**: la parte de la CPU que coordina las operaciones.
+- **Verificación en dos pasos**: Segundo control, además de la contraseña, para entrar a una cuenta.
 - **Virus**: malware que se copia dentro de otros programas y daña archivos.
